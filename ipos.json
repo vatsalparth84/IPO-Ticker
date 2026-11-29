@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:43:31.173Z",
+ "updated": "2026-11-29T05:44:59.396Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -80,11 +80,14 @@
    "name": "Encube Ethicals",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 629,
+   "hi": 658,
+   "lot": 22,
    "open": "2026-12-03",
    "close": "2026-12-07",
    "logo": "https://media.ipoji.com/ipo/images/encube-ethicals-logo.png",
    "url": "https://www.ipoji.com/ipo/encube-ethicals-ipo",
-   "size": "₹3000 Crores",
+   "size": "₹2830 Crores",
    "src": "ipoji",
    "det": 1
   },
