@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:15:48.635Z",
+ "updated": "2026-11-29T13:29:45.928Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -542,6 +542,17 @@
    "det": 1
   },
   {
+   "id": "ip-shreyas-fabtech-ltd",
+   "name": "Shreyas Fabtech Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd",
+   "src": "ipopremium",
+   "lo": 66,
+   "hi": 70,
+   "lot": 2000
+  },
+  {
    "id": "ip-travelstack-tech-ltd",
    "name": "Travelstack Tech Ltd",
    "type": "Mainboard",
@@ -550,17 +561,6 @@
    "src": "ipopremium",
    "lo": 0,
    "hi": 0
-  },
-  {
-   "id": "ip-mahanadi-coalfields",
-   "name": "Mahanadi Coalfields",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1434/mahanadi-coalfields",
-   "src": "ipopremium",
-   "lo": 129,
-   "hi": 136,
-   "lot": 110
   },
   {
    "id": "ip-watrana-rentals-ltd",
@@ -572,6 +572,17 @@
    "lo": 232,
    "hi": 245,
    "lot": 600
+  },
+  {
+   "id": "ip-mahanadi-coalfields",
+   "name": "Mahanadi Coalfields",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1434/mahanadi-coalfields",
+   "src": "ipopremium",
+   "lo": 129,
+   "hi": 136,
+   "lot": 110
   },
   {
    "id": "ip-crystal-crop-protection-ltd",
@@ -618,17 +629,6 @@
    "lot": 1200
   },
   {
-   "id": "ip-maxwell-engineering-ltd",
-   "name": "Maxwell Engineering Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1430/maxwell-engineering-ltd",
-   "src": "ipopremium",
-   "lo": 150,
-   "hi": 158,
-   "lot": 800
-  },
-  {
    "id": "ip-vectras-enprocon",
    "name": "Vectras Enprocon",
    "type": "Mainboard",
@@ -638,6 +638,17 @@
    "lo": 99,
    "hi": 105,
    "lot": 1200
+  },
+  {
+   "id": "ip-maxwell-engineering-ltd",
+   "name": "Maxwell Engineering Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1430/maxwell-engineering-ltd",
+   "src": "ipopremium",
+   "lo": 150,
+   "hi": 158,
+   "lot": 800
   },
   {
    "id": "ip-antala-industries-ltd",
@@ -660,17 +671,6 @@
    "lo": 78,
    "hi": 82,
    "lot": 182
-  },
-  {
-   "id": "ip-mksons-fine-jewels-ltd",
-   "name": "Mksons Fine Jewels Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1422/mksons-fine-jewels-ltd",
-   "src": "ipopremium",
-   "lo": 153,
-   "hi": 162,
-   "lot": 91
   }
  ]
 }
