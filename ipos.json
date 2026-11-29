@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:03:20.761Z",
+ "updated": "2026-11-29T02:43:31.173Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -89,6 +89,19 @@
    "det": 1
   },
   {
+   "id": "integris-medtech",
+   "name": "Integris Medtech",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "logo": "https://media.ipoji.com/ipo/images/integris-medtech-logo.png",
+   "url": "https://www.ipoji.com/ipo/integris-medtech-ipo",
+   "size": "₹600.00 Crores Fresh + 1,08,37,266 Shares OFS",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "milestone-gears",
    "name": "Milestone Gears",
    "type": "Mainboard",
@@ -98,17 +111,6 @@
    "logo": "https://media.ipoji.com/ipo/images/milestone-gears-logo.png",
    "url": "https://www.ipoji.com/ipo/milestone-gears-ipo",
    "size": "₹1100 Crores Approx.",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "integris-medtech",
-   "name": "Integris Medtech",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/integris-medtech-logo.png",
-   "url": "https://www.ipoji.com/ipo/integris-medtech-ipo",
-   "size": "₹600.00 Crores Fresh + 1,08,37,266 Shares OFS",
    "src": "ipoji",
    "det": 1
   },
