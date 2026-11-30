@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:29:45.928Z",
+ "updated": "2026-11-30T01:51:34.162Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -80,14 +80,14 @@
    "name": "Encube Ethicals",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "lo": 629,
-   "hi": 658,
+   "lo": 625,
+   "hi": 657,
    "lot": 22,
    "open": "2026-12-03",
    "close": "2026-12-07",
    "logo": "https://media.ipoji.com/ipo/images/encube-ethicals-logo.png",
    "url": "https://www.ipoji.com/ipo/encube-ethicals-ipo",
-   "size": "₹2830 Crores",
+   "size": "₹2830 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -96,11 +96,14 @@
    "name": "Integris Medtech",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 450,
+   "hi": 473,
+   "lot": 31,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "logo": "https://media.ipoji.com/ipo/images/integris-medtech-logo.png",
    "url": "https://www.ipoji.com/ipo/integris-medtech-ipo",
-   "size": "₹600.00 Crores Fresh + 1,08,37,266 Shares OFS",
+   "size": "₹1112.6 Cr",
    "src": "ipoji",
    "det": 1
   },
