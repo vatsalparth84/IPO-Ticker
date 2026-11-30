@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T04:58:42.541Z",
+ "updated": "2026-11-30T08:08:14.434Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 45
+   "count": 47
   },
   "ipopremium": {
    "ok": true,
@@ -108,13 +108,28 @@
    "det": 1
   },
   {
-   "id": "avaada-electro",
-   "name": "Avaada Electro",
+   "id": "travelstack-tech",
+   "name": "Travelstack Tech",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/avaada-electro-logo.png",
-   "url": "https://www.ipoji.com/ipo/avaada-electro-ipo",
-   "size": "₹7,600 Crores Approx.",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "logo": "https://media.ipoji.com/ipo/images/travelplus-ipo-logo.jpg",
+   "url": "https://www.ipoji.com/ipo/travelstack-tech-ipo",
+   "size": "₹200 Crores Fresh + 2.64 Crore shares OFS",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "tmc-transformers-india",
+   "name": "Tmc Transformers (India)",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "logo": "https://media.ipoji.com/ipo/images/tmc-transformers-india-ltd-logo.png",
+   "url": "https://www.ipoji.com/ipo/tmc-transformers-india-ipo",
+   "size": "₹550 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -245,6 +260,17 @@
    "logo": "https://media.ipoji.com/ipo/images/gujarat-victory-logo.png",
    "url": "https://www.ipoji.com/ipo/gujarat-victory-forging-ipo",
    "size": "1,97,00,000 shares",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "avaada-electro",
+   "name": "Avaada Electro",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "logo": "https://media.ipoji.com/ipo/images/avaada-electro-logo.png",
+   "url": "https://www.ipoji.com/ipo/avaada-electro-ipo",
+   "size": "₹7,600 Crores Approx.",
    "src": "ipoji",
    "det": 1
   },
@@ -554,16 +580,6 @@
    "lot": 2000
   },
   {
-   "id": "ip-travelstack-tech-ltd",
-   "name": "Travelstack Tech Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd",
-   "src": "ipopremium",
-   "lo": 0,
-   "hi": 0
-  },
-  {
    "id": "ip-watrana-rentals-ltd",
    "name": "Watrana Rentals Ltd",
    "type": "Mainboard",
@@ -608,17 +624,6 @@
    "lot": 1200
   },
   {
-   "id": "ip-johnsoncab-electricals-ltd",
-   "name": "Johnsoncab Electricals Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1428/johnsoncab-electricals-ltd",
-   "src": "ipopremium",
-   "lo": 190,
-   "hi": 200,
-   "lot": 600
-  },
-  {
    "id": "ip-hgs",
    "name": "Hgs",
    "type": "Mainboard",
@@ -628,6 +633,17 @@
    "lo": 114,
    "hi": 120,
    "lot": 1200
+  },
+  {
+   "id": "ip-johnsoncab-electricals-ltd",
+   "name": "Johnsoncab Electricals Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1428/johnsoncab-electricals-ltd",
+   "src": "ipopremium",
+   "lo": 190,
+   "hi": 200,
+   "lot": 600
   },
   {
    "id": "ip-vectras-enprocon",
@@ -672,6 +688,17 @@
    "lo": 78,
    "hi": 82,
    "lot": 182
+  },
+  {
+   "id": "ip-mksons-fine-jewels-ltd",
+   "name": "Mksons Fine Jewels Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1422/mksons-fine-jewels-ltd",
+   "src": "ipopremium",
+   "lo": 153,
+   "hi": 162,
+   "lot": 91
   }
  ]
 }
