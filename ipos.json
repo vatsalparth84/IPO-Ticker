@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T03:03:18.752Z",
+ "updated": "2026-12-01T05:33:05.491Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 47
+   "count": 49
   },
   "ipopremium": {
    "ok": true,
@@ -211,6 +211,38 @@
    "logo": "https://media.ipoji.com/ipo/images/vishwas_refoils_logo.png",
    "url": "https://www.ipoji.com/ipo/vishwas-refoils-consumer-ipo",
    "size": "₹25.78 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "shree-balajee-tapes-packaging",
+   "name": "Shree Balajee Tapes Packaging",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 114,
+   "hi": 114,
+   "lot": 1200,
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "logo": "https://media.ipoji.com/ipo/images/shree-balajee-tapes-logo.png",
+   "url": "https://www.ipoji.com/ipo/shree-balajee-tapes-packaging-ipo",
+   "size": "₹16.54 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "shreyas-fabtech",
+   "name": "Shreyas Fabtech",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 66,
+   "hi": 70,
+   "lot": 2000,
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "logo": "https://media.ipoji.com/ipo/images/shreyas-fabtech-ipo-logo.png",
+   "url": "https://www.ipoji.com/ipo/shreyas-fabtech-ipo",
+   "size": "₹40.4 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -575,17 +607,6 @@
    "det": 1
   },
   {
-   "id": "ip-shreyas-fabtech-ltd",
-   "name": "Shreyas Fabtech Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd",
-   "src": "ipopremium",
-   "lo": 66,
-   "hi": 70,
-   "lot": 2000
-  },
-  {
    "id": "ip-watrana-rentals-ltd",
    "name": "Watrana Rentals Ltd",
    "type": "Mainboard",
@@ -630,17 +651,6 @@
    "lot": 1200
   },
   {
-   "id": "ip-hgs",
-   "name": "Hgs",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1429/hgs",
-   "src": "ipopremium",
-   "lo": 114,
-   "hi": 120,
-   "lot": 1200
-  },
-  {
    "id": "ip-johnsoncab-electricals-ltd",
    "name": "Johnsoncab Electricals Ltd",
    "type": "Mainboard",
@@ -650,6 +660,17 @@
    "lo": 190,
    "hi": 200,
    "lot": 600
+  },
+  {
+   "id": "ip-hgs",
+   "name": "Hgs",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1429/hgs",
+   "src": "ipopremium",
+   "lo": 114,
+   "hi": 120,
+   "lot": 1200
   },
   {
    "id": "ip-vectras-enprocon",
@@ -705,6 +726,17 @@
    "lo": 153,
    "hi": 162,
    "lot": 91
+  },
+  {
+   "id": "ip-ajwa-projects-ltd",
+   "name": "Ajwa Projects Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1426/ajwa-projects-ltd",
+   "src": "ipopremium",
+   "lo": 203,
+   "hi": 203,
+   "lot": 600
   }
  ]
 }
