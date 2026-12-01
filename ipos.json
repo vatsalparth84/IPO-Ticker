@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:08:14.434Z",
+ "updated": "2026-12-01T03:03:18.752Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -112,11 +112,14 @@
    "name": "Travelstack Tech",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 166,
+   "hi": 175,
+   "lot": 85,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "logo": "https://media.ipoji.com/ipo/images/travelplus-ipo-logo.jpg",
    "url": "https://www.ipoji.com/ipo/travelstack-tech-ipo",
-   "size": "₹200 Crores Fresh + 2.64 Crore shares OFS",
+   "size": "₹662.65 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -125,6 +128,9 @@
    "name": "Tmc Transformers (India)",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 611,
+   "hi": 642,
+   "lot": 23,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "logo": "https://media.ipoji.com/ipo/images/tmc-transformers-india-ltd-logo.png",
