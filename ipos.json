@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:33:05.491Z",
+ "updated": "2026-12-01T14:55:39.649Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -44,22 +44,6 @@
    "det": 1
   },
   {
-   "id": "swara-baby-products",
-   "name": "Swara Baby Products",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 105,
-   "hi": 111,
-   "lot": 135,
-   "open": "2026-12-02",
-   "close": "2026-12-04",
-   "logo": "https://media.ipoji.com/ipo/images/swara-baby-logo.png",
-   "url": "https://www.ipoji.com/ipo/swara-baby-products-ipo",
-   "size": "₹800 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
    "id": "monomark-engineering",
    "name": "Monomark Engineering (India)",
    "type": "Mainboard",
@@ -72,6 +56,22 @@
    "logo": "https://media.ipoji.com/ipo/monomark-engineering-logo.png",
    "url": "https://www.ipoji.com/ipo/monomark-engineering-ipo",
    "size": "₹175.5 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "swara-baby-products",
+   "name": "Swara Baby Products",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 105,
+   "hi": 111,
+   "lot": 135,
+   "open": "2026-12-02",
+   "close": "2026-12-04",
+   "logo": "https://media.ipoji.com/ipo/images/swara-baby-logo.png",
+   "url": "https://www.ipoji.com/ipo/swara-baby-products-ipo",
+   "size": "₹800 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -108,6 +108,22 @@
    "det": 1
   },
   {
+   "id": "tmc-transformers-india",
+   "name": "Tmc Transformers (India)",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 611,
+   "hi": 642,
+   "lot": 23,
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "logo": "https://media.ipoji.com/ipo/images/tmc-transformers-india-ltd-logo.png",
+   "url": "https://www.ipoji.com/ipo/tmc-transformers-india-ipo",
+   "size": "₹550 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "travelstack-tech",
    "name": "Travelstack Tech",
    "type": "Mainboard",
@@ -124,18 +140,15 @@
    "det": 1
   },
   {
-   "id": "tmc-transformers-india",
-   "name": "Tmc Transformers (India)",
+   "id": "gujarat-victory-forging",
+   "name": "Gujarat Victory Forging",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "lo": 611,
-   "hi": 642,
-   "lot": 23,
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "logo": "https://media.ipoji.com/ipo/images/tmc-transformers-india-ltd-logo.png",
-   "url": "https://www.ipoji.com/ipo/tmc-transformers-india-ipo",
-   "size": "₹550 Cr",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "logo": "https://media.ipoji.com/ipo/images/gujarat-victory-logo.png",
+   "url": "https://www.ipoji.com/ipo/gujarat-victory-forging-ipo",
+   "size": "1,85,00,000 shares",
    "src": "ipoji",
    "det": 1
   },
@@ -287,17 +300,6 @@
    "logo": "https://media.ipoji.com/ipo/images/prestige_logo.png",
    "url": "https://www.ipoji.com/ipo/prestige-hospitality-ventures-ipo",
    "size": "₹2700 Crores Approx",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "gujarat-victory-forging",
-   "name": "Gujarat Victory Forging",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/gujarat-victory-logo.png",
-   "url": "https://www.ipoji.com/ipo/gujarat-victory-forging-ipo",
-   "size": "1,97,00,000 shares",
    "src": "ipoji",
    "det": 1
   },
@@ -456,6 +458,17 @@
    "det": 1
   },
   {
+   "id": "chartered-speed",
+   "name": "Chartered Speed",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "logo": "https://media.ipoji.com/ipo/images/chartered-speed-logo.png",
+   "url": "https://www.ipoji.com/ipo/chartered-speed-ipo",
+   "size": "₹430 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "silver-consumer-electricals",
    "name": "Silver Consumer Electricals",
    "type": "Mainboard",
@@ -596,17 +609,6 @@
    "det": 1
   },
   {
-   "id": "chartered-speed",
-   "name": "Chartered Speed",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/chartered-speed-logo.png",
-   "url": "https://www.ipoji.com/ipo/chartered-speed-ipo",
-   "size": "₹430 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
    "id": "ip-watrana-rentals-ltd",
    "name": "Watrana Rentals Ltd",
    "type": "Mainboard",
@@ -651,17 +653,6 @@
    "lot": 1200
   },
   {
-   "id": "ip-johnsoncab-electricals-ltd",
-   "name": "Johnsoncab Electricals Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1428/johnsoncab-electricals-ltd",
-   "src": "ipopremium",
-   "lo": 190,
-   "hi": 200,
-   "lot": 600
-  },
-  {
    "id": "ip-hgs",
    "name": "Hgs",
    "type": "Mainboard",
@@ -693,6 +684,17 @@
    "lo": 150,
    "hi": 158,
    "lot": 800
+  },
+  {
+   "id": "ip-johnsoncab-electricals-ltd",
+   "name": "Johnsoncab Electricals Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1428/johnsoncab-electricals-ltd",
+   "src": "ipopremium",
+   "lo": 190,
+   "hi": 200,
+   "lot": 600
   },
   {
    "id": "ip-antala-industries-ltd",
