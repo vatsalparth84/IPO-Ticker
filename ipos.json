@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T02:47:07.595Z",
+ "updated": "2026-12-02T06:59:19.481Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 48
+   "count": 50
   },
   "ipopremium": {
    "ok": true,
@@ -164,7 +164,7 @@
    "close": "2026-12-10",
    "logo": "https://media.ipoji.com/ipo/images/milestone-gears-logo.png",
    "url": "https://www.ipoji.com/ipo/milestone-gears-ipo",
-   "size": "₹975 Crores",
+   "size": "₹975 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -245,6 +245,38 @@
    "logo": "https://media.ipoji.com/ipo/images/shreyas-fabtech-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/shreyas-fabtech-ipo",
    "size": "₹40.4 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "yogiraj-powertech",
+   "name": "Yogiraj Powertech",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 81,
+   "hi": 81,
+   "lot": 1600,
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "logo": "https://media.ipoji.com/ipo/images/yogiraj-ipo-logo.png",
+   "url": "https://www.ipoji.com/ipo/yogiraj-powertech-ipo",
+   "size": "₹52.73 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "cloud-interiors",
+   "name": "Cloud Interiors",
+   "type": "SME",
+   "ex": "BSE SME",
+   "lo": 64,
+   "hi": 66,
+   "lot": 2000,
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "logo": "https://media.ipoji.com/ipo/images/cloud-interiors-logo.png",
+   "url": "https://www.ipoji.com/ipo/cloud-interiors-ipo",
+   "size": "₹43.03 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -598,28 +630,6 @@
    "det": 1
   },
   {
-   "id": "ip-yogiraj-powertech-ltd",
-   "name": "Yogiraj Powertech Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1465/yogiraj-powertech-ltd",
-   "src": "ipopremium",
-   "lo": 81,
-   "hi": 81,
-   "lot": 1600
-  },
-  {
-   "id": "ip-cloud-interiors-ltd",
-   "name": "Cloud Interiors Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1464/cloud-interiors-ltd",
-   "src": "ipopremium",
-   "lo": 64,
-   "hi": 66,
-   "lot": 2000
-  },
-  {
    "id": "ip-shree-siddhivinayak-greentech-industries-ltd",
    "name": "Shree Siddhivinayak Greentech Industries Ltd",
    "type": "Mainboard",
@@ -728,6 +738,28 @@
    "lo": 62,
    "hi": 66,
    "lot": 2000
+  },
+  {
+   "id": "ip-bombay-coated-special-steels-ltd",
+   "name": "Bombay Coated Special Steels Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1424/bombay-coated-special-steels-ltd",
+   "src": "ipopremium",
+   "lo": 78,
+   "hi": 82,
+   "lot": 182
+  },
+  {
+   "id": "ip-mksons-fine-jewels-ltd",
+   "name": "Mksons Fine Jewels Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1422/mksons-fine-jewels-ltd",
+   "src": "ipopremium",
+   "lo": 153,
+   "hi": 162,
+   "lot": 91
   }
  ]
 }
