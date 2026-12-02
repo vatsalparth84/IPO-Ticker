@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T14:55:39.649Z",
+ "updated": "2026-12-02T02:47:07.595Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 49
+   "count": 48
   },
   "ipopremium": {
    "ok": true,
@@ -144,11 +144,14 @@
    "name": "Gujarat Victory Forging",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 142,
+   "hi": 152,
+   "lot": 98,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "logo": "https://media.ipoji.com/ipo/images/gujarat-victory-logo.png",
    "url": "https://www.ipoji.com/ipo/gujarat-victory-forging-ipo",
-   "size": "1,85,00,000 shares",
+   "size": "₹281.2 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -157,25 +160,11 @@
    "name": "Milestone Gears",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
    "logo": "https://media.ipoji.com/ipo/images/milestone-gears-logo.png",
    "url": "https://www.ipoji.com/ipo/milestone-gears-ipo",
-   "size": "₹1100 Crores Approx.",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "shree-siddhivinayak-greentech-industries",
-   "name": "Shree Siddhivinayak Greentech Industries",
-   "type": "SME",
-   "ex": "NSE SME",
-   "lo": 130,
-   "hi": 142,
-   "lot": 1000,
-   "open": "2026-11-25",
-   "close": "2026-11-27",
-   "logo": "https://media.ipoji.com/ipo/images/shree-siddhivinayak-greentech-industries-logo.png",
-   "url": "https://www.ipoji.com/ipo/shree-siddhivinayak-greentech-industries-ipo",
-   "size": "₹93.66 Cr",
+   "size": "₹975 Crores",
    "src": "ipoji",
    "det": 1
   },
@@ -609,15 +598,37 @@
    "det": 1
   },
   {
-   "id": "ip-watrana-rentals-ltd",
-   "name": "Watrana Rentals Ltd",
+   "id": "ip-yogiraj-powertech-ltd",
+   "name": "Yogiraj Powertech Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1439/watrana-rentals-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1465/yogiraj-powertech-ltd",
    "src": "ipopremium",
-   "lo": 232,
-   "hi": 245,
-   "lot": 600
+   "lo": 81,
+   "hi": 81,
+   "lot": 1600
+  },
+  {
+   "id": "ip-cloud-interiors-ltd",
+   "name": "Cloud Interiors Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1464/cloud-interiors-ltd",
+   "src": "ipopremium",
+   "lo": 64,
+   "hi": 66,
+   "lot": 2000
+  },
+  {
+   "id": "ip-shree-siddhivinayak-greentech-industries-ltd",
+   "name": "Shree Siddhivinayak Greentech Industries Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1444/shree-siddhivinayak-greentech-industries-ltd",
+   "src": "ipopremium",
+   "lo": 130,
+   "hi": 142,
+   "lot": 1000
   },
   {
    "id": "ip-mahanadi-coalfields",
@@ -629,6 +640,17 @@
    "lo": 129,
    "hi": 136,
    "lot": 110
+  },
+  {
+   "id": "ip-watrana-rentals-ltd",
+   "name": "Watrana Rentals Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1439/watrana-rentals-ltd",
+   "src": "ipopremium",
+   "lo": 232,
+   "hi": 245,
+   "lot": 600
   },
   {
    "id": "ip-crystal-crop-protection-ltd",
@@ -653,26 +675,15 @@
    "lot": 1200
   },
   {
-   "id": "ip-hgs",
-   "name": "Hgs",
+   "id": "ip-johnsoncab-electricals-ltd",
+   "name": "Johnsoncab Electricals Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1429/hgs",
+   "url": "https://www.ipopremium.in/view/ipo/1428/johnsoncab-electricals-ltd",
    "src": "ipopremium",
-   "lo": 114,
-   "hi": 120,
-   "lot": 1200
-  },
-  {
-   "id": "ip-vectras-enprocon",
-   "name": "Vectras Enprocon",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1431/vectras-enprocon",
-   "src": "ipopremium",
-   "lo": 99,
-   "hi": 105,
-   "lot": 1200
+   "lo": 190,
+   "hi": 200,
+   "lot": 600
   },
   {
    "id": "ip-maxwell-engineering-ltd",
@@ -686,15 +697,26 @@
    "lot": 800
   },
   {
-   "id": "ip-johnsoncab-electricals-ltd",
-   "name": "Johnsoncab Electricals Ltd",
+   "id": "ip-vectras-enprocon",
+   "name": "Vectras Enprocon",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1428/johnsoncab-electricals-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1431/vectras-enprocon",
    "src": "ipopremium",
-   "lo": 190,
-   "hi": 200,
-   "lot": 600
+   "lo": 99,
+   "hi": 105,
+   "lot": 1200
+  },
+  {
+   "id": "ip-hgs",
+   "name": "Hgs",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1429/hgs",
+   "src": "ipopremium",
+   "lo": 114,
+   "hi": 120,
+   "lot": 1200
   },
   {
    "id": "ip-antala-industries-ltd",
@@ -706,39 +728,6 @@
    "lo": 62,
    "hi": 66,
    "lot": 2000
-  },
-  {
-   "id": "ip-bombay-coated-special-steels-ltd",
-   "name": "Bombay Coated Special Steels Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1424/bombay-coated-special-steels-ltd",
-   "src": "ipopremium",
-   "lo": 78,
-   "hi": 82,
-   "lot": 182
-  },
-  {
-   "id": "ip-mksons-fine-jewels-ltd",
-   "name": "Mksons Fine Jewels Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1422/mksons-fine-jewels-ltd",
-   "src": "ipopremium",
-   "lo": 153,
-   "hi": 162,
-   "lot": 91
-  },
-  {
-   "id": "ip-ajwa-projects-ltd",
-   "name": "Ajwa Projects Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1426/ajwa-projects-ltd",
-   "src": "ipopremium",
-   "lo": 203,
-   "hi": 203,
-   "lot": 600
   }
  ]
 }
