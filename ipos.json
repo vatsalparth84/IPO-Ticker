@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T06:59:19.481Z",
+ "updated": "2026-12-02T11:41:15.863Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 50
+   "count": 51
   },
   "ipopremium": {
    "ok": true,
@@ -165,6 +165,19 @@
    "logo": "https://media.ipoji.com/ipo/images/milestone-gears-logo.png",
    "url": "https://www.ipoji.com/ipo/milestone-gears-ipo",
    "size": "₹975 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "mehta-hitech",
+   "name": "Mehta Hitech Industries",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "logo": "https://media.ipoji.com/ipo/images/mehta-hitech-ipo-logo.png",
+   "url": "https://www.ipoji.com/ipo/mehta-hitech-ipo",
+   "size": "63,96,000 shares",
    "src": "ipoji",
    "det": 1
   },
@@ -751,15 +764,15 @@
    "lot": 182
   },
   {
-   "id": "ip-mksons-fine-jewels-ltd",
-   "name": "Mksons Fine Jewels Ltd",
+   "id": "ip-carver-roboweld-ltd",
+   "name": "Carver Roboweld Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1422/mksons-fine-jewels-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1425/carver-roboweld-ltd",
    "src": "ipopremium",
-   "lo": 153,
-   "hi": 162,
-   "lot": 91
+   "lo": 76,
+   "hi": 80,
+   "lot": 1600
   }
  ]
 }
