@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:45:25.951Z",
+ "updated": "2026-12-03T04:23:45.335Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -144,6 +144,9 @@
    "name": "Milestone Gears",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 211,
+   "hi": 222,
+   "lot": 67,
    "open": "2026-12-08",
    "close": "2026-12-10",
    "logo": "https://media.ipoji.com/ipo/images/milestone-gears-logo.png",
@@ -157,11 +160,14 @@
    "name": "Mehta Hitech Industries",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 225,
+   "hi": 240,
+   "lot": 60,
    "open": "2026-12-08",
    "close": "2026-12-10",
    "logo": "https://media.ipoji.com/ipo/images/mehta-hitech-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/mehta-hitech-ipo",
-   "size": "63,96,000 shares",
+   "size": "₹153.24 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -230,22 +236,6 @@
    "det": 1
   },
   {
-   "id": "shreyas-fabtech",
-   "name": "Shreyas Fabtech",
-   "type": "SME",
-   "ex": "NSE SME",
-   "lo": 66,
-   "hi": 70,
-   "lot": 2000,
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "logo": "https://media.ipoji.com/ipo/images/shreyas-fabtech-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/shreyas-fabtech-ipo",
-   "size": "₹40.4 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
    "id": "yogiraj-powertech",
    "name": "Yogiraj Powertech",
    "type": "SME",
@@ -258,6 +248,22 @@
    "logo": "https://media.ipoji.com/ipo/images/yogiraj-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/yogiraj-powertech-ipo",
    "size": "₹52.73 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "shreyas-fabtech",
+   "name": "Shreyas Fabtech",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 66,
+   "hi": 70,
+   "lot": 2000,
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "logo": "https://media.ipoji.com/ipo/images/shreyas-fabtech-ipo-logo.png",
+   "url": "https://www.ipoji.com/ipo/shreyas-fabtech-ipo",
+   "size": "₹40.4 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -306,7 +312,7 @@
    "ex": "NSE · BSE",
    "logo": "https://media.ipoji.com/ipo/images/incred-logo.png",
    "url": "https://www.ipoji.com/ipo/incred-holdings-ipo",
-   "size": "₹3,500–4,500 Cr Approx",
+   "size": "₹750 Crores + OFS: 6.28 Crore Shares",
    "src": "ipoji",
    "det": 1
   },
@@ -627,6 +633,28 @@
    "det": 1
   },
   {
+   "id": "ip-aditya-creative-ornaments-ltd",
+   "name": "Aditya Creative Ornaments Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1468/aditya-creative-ornaments-ltd",
+   "src": "ipopremium",
+   "lo": 101,
+   "hi": 106,
+   "lot": 1200
+  },
+  {
+   "id": "ip-mother-agri-food-ltd",
+   "name": "Mother Agri Food Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1467/mother-agri-food-ltd",
+   "src": "ipopremium",
+   "lo": 40,
+   "hi": 42,
+   "lot": 3000
+  },
+  {
    "id": "ip-foodlink-fb-holdings",
    "name": "Foodlink Fb Holdings",
    "type": "Mainboard",
@@ -735,28 +763,6 @@
    "lo": 114,
    "hi": 120,
    "lot": 1200
-  },
-  {
-   "id": "ip-antala-industries-ltd",
-   "name": "Antala Industries Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1427/antala-industries-ltd",
-   "src": "ipopremium",
-   "lo": 62,
-   "hi": 66,
-   "lot": 2000
-  },
-  {
-   "id": "ip-bombay-coated-special-steels-ltd",
-   "name": "Bombay Coated Special Steels Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1424/bombay-coated-special-steels-ltd",
-   "src": "ipopremium",
-   "lo": 78,
-   "hi": 82,
-   "lot": 182
   }
  ]
 }
