@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T11:41:15.863Z",
+ "updated": "2026-12-03T01:45:25.951Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 51
+   "count": 50
   },
   "ipopremium": {
    "ok": true,
@@ -11,22 +11,6 @@
   }
  },
  "ipos": [
-  {
-   "id": "foodlink-fb",
-   "name": "Foodlink F&B Holdings (India)",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 180,
-   "hi": 191,
-   "lot": 78,
-   "open": "2026-11-26",
-   "close": "2026-11-30",
-   "logo": "https://media.ipoji.com/ipo/images/foodlink-fb-india-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/foodlink-fb-ipo",
-   "size": "₹360.76 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
   {
    "id": "matangi-rubber",
    "name": "Matangi Rubber",
@@ -643,6 +627,17 @@
    "det": 1
   },
   {
+   "id": "ip-foodlink-fb-holdings",
+   "name": "Foodlink Fb Holdings",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1440/foodlink-fb-holdings",
+   "src": "ipopremium",
+   "lo": 181,
+   "hi": 191,
+   "lot": 78
+  },
+  {
    "id": "ip-shree-siddhivinayak-greentech-industries-ltd",
    "name": "Shree Siddhivinayak Greentech Industries Ltd",
    "type": "Mainboard",
@@ -762,17 +757,6 @@
    "lo": 78,
    "hi": 82,
    "lot": 182
-  },
-  {
-   "id": "ip-carver-roboweld-ltd",
-   "name": "Carver Roboweld Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1425/carver-roboweld-ltd",
-   "src": "ipopremium",
-   "lo": 76,
-   "hi": 80,
-   "lot": 1600
   }
  ]
 }
