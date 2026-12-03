@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T04:23:45.335Z",
+ "updated": "2026-12-03T06:52:57.955Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 50
+   "count": 51
   },
   "ipopremium": {
    "ok": true,
@@ -167,7 +167,20 @@
    "close": "2026-12-10",
    "logo": "https://media.ipoji.com/ipo/images/mehta-hitech-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/mehta-hitech-ipo",
-   "size": "₹153.24 Cr",
+   "size": "₹153.5 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "incred-holdings",
+   "name": "InCred Holdings",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "logo": "https://media.ipoji.com/ipo/images/incred-logo.png",
+   "url": "https://www.ipoji.com/ipo/incred-holdings-ipo",
+   "size": "₹750 Crores + OFS: 5.72 Crore Shares",
    "src": "ipoji",
    "det": 1
   },
@@ -284,6 +297,22 @@
    "det": 1
   },
   {
+   "id": "mother-agri-food",
+   "name": "Mother Agri Food",
+   "type": "SME",
+   "ex": "BSE SME",
+   "lo": 40,
+   "hi": 42,
+   "lot": 3000,
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "logo": "https://media.ipoji.com/ipo/images/mother-agri-logo.png",
+   "url": "https://www.ipoji.com/ipo/mother-agri-food-ipo",
+   "size": "₹26.57 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "veritas-finance",
    "name": "Veritas Finance",
    "type": "Mainboard",
@@ -302,17 +331,6 @@
    "logo": "https://media.ipoji.com/ipo/images/sk-finance-logo.jpeg",
    "url": "https://www.ipoji.com/ipo/sk-finance-ipo",
    "size": "₹2200 Crores Approx",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "incred-holdings",
-   "name": "InCred Holdings",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/incred-logo.png",
-   "url": "https://www.ipoji.com/ipo/incred-holdings-ipo",
-   "size": "₹750 Crores + OFS: 6.28 Crore Shares",
    "src": "ipoji",
    "det": 1
   },
@@ -644,17 +662,6 @@
    "lot": 1200
   },
   {
-   "id": "ip-mother-agri-food-ltd",
-   "name": "Mother Agri Food Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1467/mother-agri-food-ltd",
-   "src": "ipopremium",
-   "lo": 40,
-   "hi": 42,
-   "lot": 3000
-  },
-  {
    "id": "ip-foodlink-fb-holdings",
    "name": "Foodlink Fb Holdings",
    "type": "Mainboard",
@@ -763,6 +770,17 @@
    "lo": 114,
    "hi": 120,
    "lot": 1200
+  },
+  {
+   "id": "ip-antala-industries-ltd",
+   "name": "Antala Industries Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1427/antala-industries-ltd",
+   "src": "ipopremium",
+   "lo": 62,
+   "hi": 66,
+   "lot": 2000
   }
  ]
 }
