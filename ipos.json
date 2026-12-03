@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:29:22.666Z",
+ "updated": "2026-12-03T13:45:56.383Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -181,6 +181,17 @@
    "logo": "https://media.ipoji.com/ipo/images/incred-logo.png",
    "url": "https://www.ipoji.com/ipo/incred-holdings-ipo",
    "size": "₹750 Crores + OFS: 5.72 Crore Shares",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "oyo",
+   "name": "Oravel Stays (OYO IPO)",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "logo": "https://media.ipoji.com/ipo/images/oyo-logo.png",
+   "url": "https://www.ipoji.com/ipo/oyo-ipo",
+   "size": "₹6,650 Crores Approx.",
    "src": "ipoji",
    "det": 1
   },
@@ -578,17 +589,6 @@
    "logo": "https://media.ipoji.com/ipo/images/ardee-engineering-logo.jpg",
    "url": "https://www.ipoji.com/ipo/ardee-engineering-ipo",
    "size": "₹500 Crores Approx.",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "oyo",
-   "name": "Oravel Stays (OYO IPO)",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/oyo-logo.png",
-   "url": "https://www.ipoji.com/ipo/oyo-ipo",
-   "size": "₹6,650 Crores Approx.",
    "src": "ipoji",
    "det": 1
   },
