@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03T06:52:57.955Z",
+ "updated": "2026-12-03T09:29:22.666Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 51
+   "count": 52
   },
   "ipopremium": {
    "ok": true,
-   "count": 12
+   "count": 10
   }
  },
  "ipos": [
@@ -309,6 +309,22 @@
    "logo": "https://media.ipoji.com/ipo/images/mother-agri-logo.png",
    "url": "https://www.ipoji.com/ipo/mother-agri-food-ipo",
    "size": "₹26.57 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "aditya-creative-ornaments",
+   "name": "Aditya Creative Ornaments",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 101,
+   "hi": 106,
+   "lot": 1200,
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "logo": "https://media.ipoji.com/ipo/images/aco-logo.png",
+   "url": "https://www.ipoji.com/ipo/aditya-creative-ornaments-ipo",
+   "size": "₹55.08 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -651,17 +667,6 @@
    "det": 1
   },
   {
-   "id": "ip-aditya-creative-ornaments-ltd",
-   "name": "Aditya Creative Ornaments Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1468/aditya-creative-ornaments-ltd",
-   "src": "ipopremium",
-   "lo": 101,
-   "hi": 106,
-   "lot": 1200
-  },
-  {
    "id": "ip-foodlink-fb-holdings",
    "name": "Foodlink Fb Holdings",
    "type": "Mainboard",
@@ -770,17 +775,6 @@
    "lo": 114,
    "hi": 120,
    "lot": 1200
-  },
-  {
-   "id": "ip-antala-industries-ltd",
-   "name": "Antala Industries Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1427/antala-industries-ltd",
-   "src": "ipopremium",
-   "lo": 62,
-   "hi": 66,
-   "lot": 2000
   }
  ]
 }
