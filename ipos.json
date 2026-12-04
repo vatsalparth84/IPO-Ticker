@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03T13:45:56.383Z",
+ "updated": "2026-12-04T00:09:50.207Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 52
+   "count": 51
   },
   "ipopremium": {
    "ok": true,
-   "count": 10
+   "count": 11
   }
  },
  "ipos": [
@@ -192,22 +192,6 @@
    "logo": "https://media.ipoji.com/ipo/images/oyo-logo.png",
    "url": "https://www.ipoji.com/ipo/oyo-ipo",
    "size": "₹6,650 Crores Approx.",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "airpro-technology",
-   "name": "Airpro Technology India",
-   "type": "SME",
-   "ex": "NSE SME",
-   "lo": 99,
-   "hi": 99,
-   "lot": 1200,
-   "open": "2026-11-27",
-   "close": "2026-12-01",
-   "logo": "https://media.ipoji.com/ipo/images/airpro-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/airpro-technology-ipo",
-   "size": "₹35.64 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -665,6 +649,17 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
+  },
+  {
+   "id": "ip-airpro-technology-india-ltd",
+   "name": "Airpro Technology India Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1455/airpro-technology-india-ltd",
+   "src": "ipopremium",
+   "lo": 99,
+   "hi": 99,
+   "lot": 1200
   },
   {
    "id": "ip-foodlink-fb-holdings",
