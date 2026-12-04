@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:52:13.576Z",
+ "updated": "2026-12-04T10:46:18.740Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -669,6 +669,16 @@
    "hi": 0
   },
   {
+   "id": "ip-social-worth-technologies-ltd",
+   "name": "Social Worth Technologies Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1469/social-worth-technologies-ltd",
+   "src": "ipopremium",
+   "lo": 0,
+   "hi": 0
+  },
+  {
    "id": "ip-sobo-films-holdings-ltd",
    "name": "Sobo Films Holdings Ltd",
    "type": "Mainboard",
@@ -754,17 +764,6 @@
    "src": "ipopremium",
    "lo": 88,
    "hi": 94,
-   "lot": 1200
-  },
-  {
-   "id": "ip-vectras-enprocon",
-   "name": "Vectras Enprocon",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1431/vectras-enprocon",
-   "src": "ipopremium",
-   "lo": 99,
-   "hi": 105,
    "lot": 1200
   }
  ]
