@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:09:50.207Z",
+ "updated": "2026-12-04T02:47:51.448Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "ipopremium": {
    "ok": true,
-   "count": 11
+   "count": 10
   }
  },
  "ipos": [
@@ -172,15 +172,34 @@
    "det": 1
   },
   {
+   "id": "veritas-finance",
+   "name": "Veritas Finance",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 333,
+   "hi": 351,
+   "lot": 42,
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "logo": "https://media.ipoji.com/ipo/images/veritas-finance-logo.png",
+   "url": "https://www.ipoji.com/ipo/veritas-finance-ipo",
+   "size": "₹1183.57 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "incred-holdings",
    "name": "InCred Holdings",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 123,
+   "hi": 130,
+   "lot": 115,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "logo": "https://media.ipoji.com/ipo/images/incred-logo.png",
    "url": "https://www.ipoji.com/ipo/incred-holdings-ipo",
-   "size": "₹750 Crores + OFS: 5.72 Crore Shares",
+   "size": "₹1494.05 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -320,17 +339,6 @@
    "logo": "https://media.ipoji.com/ipo/images/aco-logo.png",
    "url": "https://www.ipoji.com/ipo/aditya-creative-ornaments-ipo",
    "size": "₹55.08 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "veritas-finance",
-   "name": "Veritas Finance",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/veritas-finance-logo.png",
-   "url": "https://www.ipoji.com/ipo/veritas-finance-ipo",
-   "size": "₹2800 Crores Approx",
    "src": "ipoji",
    "det": 1
   },
@@ -651,6 +659,17 @@
    "det": 1
   },
   {
+   "id": "ip-sobo-films-holdings-ltd",
+   "name": "Sobo Films Holdings Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1470/sobo-films-holdings-ltd",
+   "src": "ipopremium",
+   "lo": 81,
+   "hi": 81,
+   "lot": 1600
+  },
+  {
    "id": "ip-airpro-technology-india-ltd",
    "name": "Airpro Technology India Ltd",
    "type": "Mainboard",
@@ -728,17 +747,6 @@
    "lot": 1200
   },
   {
-   "id": "ip-johnsoncab-electricals-ltd",
-   "name": "Johnsoncab Electricals Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1428/johnsoncab-electricals-ltd",
-   "src": "ipopremium",
-   "lo": 190,
-   "hi": 200,
-   "lot": 600
-  },
-  {
    "id": "ip-maxwell-engineering-ltd",
    "name": "Maxwell Engineering Ltd",
    "type": "Mainboard",
@@ -758,17 +766,6 @@
    "src": "ipopremium",
    "lo": 99,
    "hi": 105,
-   "lot": 1200
-  },
-  {
-   "id": "ip-hgs",
-   "name": "Hgs",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1429/hgs",
-   "src": "ipopremium",
-   "lo": 114,
-   "hi": 120,
    "lot": 1200
   }
  ]
