@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:47:51.448Z",
+ "updated": "2026-12-04T06:52:13.576Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -659,6 +659,16 @@
    "det": 1
   },
   {
+   "id": "ip-lalbaba-engineering-ltd",
+   "name": "Lalbaba Engineering Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1472/lalbaba-engineering-ltd",
+   "src": "ipopremium",
+   "lo": 0,
+   "hi": 0
+  },
+  {
    "id": "ip-sobo-films-holdings-ltd",
    "name": "Sobo Films Holdings Ltd",
    "type": "Mainboard",
@@ -745,17 +755,6 @@
    "lo": 88,
    "hi": 94,
    "lot": 1200
-  },
-  {
-   "id": "ip-maxwell-engineering-ltd",
-   "name": "Maxwell Engineering Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1430/maxwell-engineering-ltd",
-   "src": "ipopremium",
-   "lo": 150,
-   "hi": 158,
-   "lot": 800
   },
   {
    "id": "ip-vectras-enprocon",
