@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:47:36.151Z",
+ "updated": "2026-12-05T13:35:03.907Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "ipopremium": {
    "ok": true,
-   "count": 9
+   "count": 8
   }
  },
  "ipos": [
@@ -770,17 +770,6 @@
    "lo": 259,
    "hi": 272,
    "lot": 55
-  },
-  {
-   "id": "ip-vedant-poly-fabs-ltd",
-   "name": "Vedant Poly Fabs Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1432/vedant-poly-fabs-ltd",
-   "src": "ipopremium",
-   "lo": 88,
-   "hi": 94,
-   "lot": 1200
   }
  ]
 }
