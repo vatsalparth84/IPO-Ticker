@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T10:46:18.740Z",
+ "updated": "2026-12-05T04:32:17.466Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 51
+   "count": 52
   },
   "ipopremium": {
    "ok": true,
@@ -200,6 +200,19 @@
    "logo": "https://media.ipoji.com/ipo/images/incred-logo.png",
    "url": "https://www.ipoji.com/ipo/incred-holdings-ipo",
    "size": "₹1494.05 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "fibe",
+   "name": "Fibe",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "logo": "https://media.ipoji.com/ipo/images/fibe-ipo-logo.png",
+   "url": "https://www.ipoji.com/ipo/fibe-ipo",
+   "size": "₹750 Cr Fresh + 3.73 Crore shares OFS",
    "src": "ipoji",
    "det": 1
   },
