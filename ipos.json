@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T04:32:17.466Z",
+ "updated": "2026-12-05T05:47:36.151Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 52
+   "count": 53
   },
   "ipopremium": {
    "ok": true,
-   "count": 10
+   "count": 9
   }
  },
  "ipos": [
@@ -213,6 +213,19 @@
    "logo": "https://media.ipoji.com/ipo/images/fibe-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/fibe-ipo",
    "size": "₹750 Cr Fresh + 3.73 Crore shares OFS",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "lalbaba-engineering",
+   "name": "Lalbaba Engineering",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "logo": "https://media.ipoji.com/ipo/images/lalbaba-engineering-logo.png",
+   "url": "https://www.ipoji.com/ipo/lalbaba-engineering-ipo",
+   "size": "₹967 Crores",
    "src": "ipoji",
    "det": 1
   },
@@ -670,16 +683,6 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
-  },
-  {
-   "id": "ip-lalbaba-engineering-ltd",
-   "name": "Lalbaba Engineering Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1472/lalbaba-engineering-ltd",
-   "src": "ipopremium",
-   "lo": 0,
-   "hi": 0
   },
   {
    "id": "ip-social-worth-technologies-ltd",
