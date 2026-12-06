@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:17:23.863Z",
+ "updated": "2026-12-06T14:21:49.259Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -353,22 +353,6 @@
    "det": 1
   },
   {
-   "id": "aditya-creative-ornaments",
-   "name": "Aditya Creative Ornaments",
-   "type": "SME",
-   "ex": "NSE SME",
-   "lo": 101,
-   "hi": 106,
-   "lot": 1200,
-   "open": "2026-12-09",
-   "close": "2026-12-11",
-   "logo": "https://media.ipoji.com/ipo/images/aco-logo.png",
-   "url": "https://www.ipoji.com/ipo/aditya-creative-ornaments-ipo",
-   "size": "₹55.08 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
    "id": "sobo-films-holdings",
    "name": "Sobo Films Holdings",
    "type": "SME",
@@ -381,6 +365,22 @@
    "logo": "https://media.ipoji.com/ipo/images/sobo-films-logo.png",
    "url": "https://www.ipoji.com/ipo/sobo-films-holdings-ipo",
    "size": "₹27.8 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "aditya-creative-ornaments",
+   "name": "Aditya Creative Ornaments",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 101,
+   "hi": 106,
+   "lot": 1200,
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "logo": "https://media.ipoji.com/ipo/images/aco-logo.png",
+   "url": "https://www.ipoji.com/ipo/aditya-creative-ornaments-ipo",
+   "size": "₹55.08 Cr",
    "src": "ipoji",
    "det": 1
   },
