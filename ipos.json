@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T13:35:03.907Z",
+ "updated": "2026-12-06T10:17:23.863Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 53
+   "count": 54
   },
   "ipopremium": {
    "ok": true,
-   "count": 8
+   "count": 7
   }
  },
  "ipos": [
@@ -369,6 +369,22 @@
    "det": 1
   },
   {
+   "id": "sobo-films-holdings",
+   "name": "Sobo Films Holdings",
+   "type": "SME",
+   "ex": "BSE SME",
+   "lo": 81,
+   "hi": 81,
+   "lot": 1600,
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "logo": "https://media.ipoji.com/ipo/images/sobo-films-logo.png",
+   "url": "https://www.ipoji.com/ipo/sobo-films-holdings-ipo",
+   "size": "₹27.8 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "sk-finance",
    "name": "SK Finance",
    "type": "Mainboard",
@@ -693,17 +709,6 @@
    "src": "ipopremium",
    "lo": 0,
    "hi": 0
-  },
-  {
-   "id": "ip-sobo-films-holdings-ltd",
-   "name": "Sobo Films Holdings Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1470/sobo-films-holdings-ltd",
-   "src": "ipopremium",
-   "lo": 81,
-   "hi": 81,
-   "lot": 1600
   },
   {
    "id": "ip-airpro-technology-india-ltd",
