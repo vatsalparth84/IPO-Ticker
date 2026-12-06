@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:21:49.259Z",
+ "updated": "2026-12-06T21:15:43.847Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -707,8 +707,9 @@
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1469/social-worth-technologies-ltd",
    "src": "ipopremium",
-   "lo": 0,
-   "hi": 0
+   "lo": 170,
+   "hi": 179,
+   "lot": 83
   },
   {
    "id": "ip-airpro-technology-india-ltd",
