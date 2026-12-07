@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:48:29.002Z",
+ "updated": "2026-12-07T06:04:21.913Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "ipopremium": {
    "ok": true,
-   "count": 7
+   "count": 6
   }
  },
  "ipos": [
@@ -247,7 +247,7 @@
    "close": "2026-12-15",
    "logo": "https://media.ipoji.com/ipo/images/oravel-oyo-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/oyo-ipo",
-   "size": "₹3,350 Crores Approx.",
+   "size": "₹3350 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -789,17 +789,6 @@
    "lo": 232,
    "hi": 245,
    "lot": 600
-  },
-  {
-   "id": "ip-crystal-crop-protection-ltd",
-   "name": "Crystal Crop Protection Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1438/crystal-crop-protection-ltd",
-   "src": "ipopremium",
-   "lo": 259,
-   "hi": 272,
-   "lot": 55
   }
  ]
 }
