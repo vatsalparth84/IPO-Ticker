@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T01:48:57.233Z",
+ "updated": "2026-12-07T02:48:29.002Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 54
+   "count": 55
   },
   "ipopremium": {
    "ok": true,
@@ -240,11 +240,27 @@
    "name": "Oravel Stays (OYO IPO)",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 12,
+   "hi": 13,
+   "lot": 1153,
    "open": "2026-12-11",
    "close": "2026-12-15",
-   "logo": "https://media.ipoji.com/ipo/images/oyo-logo.png",
+   "logo": "https://media.ipoji.com/ipo/images/oravel-oyo-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/oyo-ipo",
    "size": "₹3,350 Crores Approx.",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "atomberg-technologies",
+   "name": "Atomberg Technologies",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "logo": "https://media.ipoji.com/ipo/images/atomberg-ipo-logo.png",
+   "url": "https://www.ipoji.com/ipo/atomberg-technologies-ipo",
+   "size": "₹425 Crores Fresh + 7.12 Cr shares OFS",
    "src": "ipoji",
    "det": 1
   },
