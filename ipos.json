@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:04:21.913Z",
+ "updated": "2026-12-07T08:08:49.768Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -55,7 +55,7 @@
    "close": "2026-12-04",
    "logo": "https://media.ipoji.com/ipo/images/swara-baby-logo.png",
    "url": "https://www.ipoji.com/ipo/swara-baby-products-ipo",
-   "size": "₹800 Cr",
+   "size": "₹631.69 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -236,6 +236,19 @@
    "det": 1
   },
   {
+   "id": "atomberg-technologies",
+   "name": "Atomberg Technologies",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "logo": "https://media.ipoji.com/ipo/images/atomberg-ipo-logo.png",
+   "url": "https://www.ipoji.com/ipo/atomberg-technologies-ipo",
+   "size": "₹425 Crores Fresh + 7.12 Cr shares OFS",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "oyo",
    "name": "Oravel Stays (OYO IPO)",
    "type": "Mainboard",
@@ -248,19 +261,6 @@
    "logo": "https://media.ipoji.com/ipo/images/oravel-oyo-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/oyo-ipo",
    "size": "₹3350 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "atomberg-technologies",
-   "name": "Atomberg Technologies",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "logo": "https://media.ipoji.com/ipo/images/atomberg-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/atomberg-technologies-ipo",
-   "size": "₹425 Crores Fresh + 7.12 Cr shares OFS",
    "src": "ipoji",
    "det": 1
   },
