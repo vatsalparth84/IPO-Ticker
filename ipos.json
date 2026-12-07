@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:15:43.847Z",
+ "updated": "2026-12-07T01:48:57.233Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -208,11 +208,14 @@
    "name": "Fibe",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 170,
+   "hi": 179,
+   "lot": 83,
    "open": "2026-12-10",
    "close": "2026-12-14",
    "logo": "https://media.ipoji.com/ipo/images/fibe-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/fibe-ipo",
-   "size": "₹750 Cr Fresh + 3.73 Crore shares OFS",
+   "size": "₹1418.39 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -221,11 +224,14 @@
    "name": "Lalbaba Engineering",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 400,
+   "hi": 422,
+   "lot": 35,
    "open": "2026-12-10",
    "close": "2026-12-14",
    "logo": "https://media.ipoji.com/ipo/images/lalbaba-engineering-logo.png",
    "url": "https://www.ipoji.com/ipo/lalbaba-engineering-ipo",
-   "size": "₹967 Crores",
+   "size": "₹967 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -234,9 +240,11 @@
    "name": "Oravel Stays (OYO IPO)",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
    "logo": "https://media.ipoji.com/ipo/images/oyo-logo.png",
    "url": "https://www.ipoji.com/ipo/oyo-ipo",
-   "size": "₹6,650 Crores Approx.",
+   "size": "₹3,350 Crores Approx.",
    "src": "ipoji",
    "det": 1
   },
