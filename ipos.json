@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:19:03.165Z",
+ "updated": "2026-12-08T11:48:52.123Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -248,6 +248,17 @@
    "logo": "https://media.ipoji.com/ipo/images/oravel-oyo-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/oyo-ipo",
    "size": "₹3350 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "svatantra-microfin",
+   "name": "Svatantra Microfin",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "logo": "https://media.ipoji.com/ipo/images/svatantra-microfin-limited-logo.png",
+   "url": "https://www.ipoji.com/ipo/svatantra-microfin-ipo",
+   "size": "₹3000 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -502,17 +513,6 @@
    "logo": "https://media.ipoji.com/ipo/images/credila-financial-logo.jpeg",
    "url": "https://www.ipoji.com/ipo/credila-financial-services-ipo",
    "size": "₹5000 Crores Approx",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "svatantra-microfin",
-   "name": "Svatantra Microfin",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/svatantra-microfin-limited-logo.png",
-   "url": "https://www.ipoji.com/ipo/svatantra-microfin-ipo",
-   "size": "₹3000 Cr",
    "src": "ipoji",
    "det": 1
   },
