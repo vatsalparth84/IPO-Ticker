@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:18:11.434Z",
+ "updated": "2026-12-08T02:47:00.365Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -224,11 +224,14 @@
    "name": "Atomberg Technologies",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 120,
+   "hi": 127,
+   "lot": 118,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "logo": "https://media.ipoji.com/ipo/images/atomberg-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/atomberg-technologies-ipo",
-   "size": "₹425 Crores Fresh + 7.12 Cr shares OFS",
+   "size": "₹1329.56 Cr",
    "src": "ipoji",
    "det": 1
   },
