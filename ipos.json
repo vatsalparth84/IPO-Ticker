@@ -1,32 +1,16 @@
 {
- "updated": "2026-12-07T08:08:49.768Z",
+ "updated": "2026-12-08T00:18:11.434Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 55
+   "count": 53
   },
   "ipopremium": {
    "ok": true,
-   "count": 6
+   "count": 8
   }
  },
  "ipos": [
-  {
-   "id": "matangi-rubber",
-   "name": "Matangi Rubber",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 163,
-   "hi": 172,
-   "lot": 87,
-   "open": "2026-12-01",
-   "close": "2026-12-03",
-   "logo": "https://media.ipoji.com/ipo/images/matangi-rubber-logo.png",
-   "url": "https://www.ipoji.com/ipo/matangi-rubber-ipo",
-   "size": "₹125.16 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
   {
    "id": "monomark-engineering",
    "name": "Monomark Engineering (India)",
@@ -261,22 +245,6 @@
    "logo": "https://media.ipoji.com/ipo/images/oravel-oyo-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/oyo-ipo",
    "size": "₹3350 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "a-j-packaging",
-   "name": "A J Packaging",
-   "type": "SME",
-   "ex": "NSE SME",
-   "lo": 175,
-   "hi": 180,
-   "lot": 800,
-   "open": "2026-12-01",
-   "close": "2026-12-03",
-   "logo": "https://media.ipoji.com/ipo/images/aj-packaging-logo.png",
-   "url": "https://www.ipoji.com/ipo/a-j-packaging-ipo",
-   "size": "₹54 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -734,6 +702,28 @@
    "lo": 170,
    "hi": 179,
    "lot": 83
+  },
+  {
+   "id": "ip-matangi-rubber-ltd",
+   "name": "Matangi Rubber Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1454/matangi-rubber-ltd",
+   "src": "ipopremium",
+   "lo": 163,
+   "hi": 172,
+   "lot": 87
+  },
+  {
+   "id": "ip-a-j-packaging-ltd",
+   "name": "A J Packaging Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1435/a-j-packaging-ltd",
+   "src": "ipopremium",
+   "lo": 175,
+   "hi": 180,
+   "lot": 800
   },
   {
    "id": "ip-airpro-technology-india-ltd",
