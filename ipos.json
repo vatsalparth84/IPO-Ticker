@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:48:52.123Z",
+ "updated": "2026-12-08T12:56:18.622Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -778,15 +778,15 @@
    "lot": 1000
   },
   {
-   "id": "ip-watrana-rentals-ltd",
-   "name": "Watrana Rentals Ltd",
+   "id": "ip-mahanadi-coalfields",
+   "name": "Mahanadi Coalfields",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1439/watrana-rentals-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1434/mahanadi-coalfields",
    "src": "ipopremium",
-   "lo": 232,
-   "hi": 245,
-   "lot": 600
+   "lo": 129,
+   "hi": 136,
+   "lot": 110
   }
  ]
 }
