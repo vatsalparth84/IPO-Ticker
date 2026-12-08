@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T05:49:04.048Z",
+ "updated": "2026-12-08T06:53:44.943Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 53
+   "count": 54
   },
   "ipopremium": {
    "ok": true,
@@ -376,6 +376,22 @@
    "logo": "https://media.ipoji.com/ipo/images/aco-logo.png",
    "url": "https://www.ipoji.com/ipo/aditya-creative-ornaments-ipo",
    "size": "₹55.08 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "govindah-nutrition",
+   "name": "Govindah Nutrition",
+   "type": "SME",
+   "ex": "BSE SME",
+   "lo": 169,
+   "hi": 178,
+   "lot": 800,
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "logo": "https://media.ipoji.com/ipo/images/govindah-ipo-logo.png",
+   "url": "https://www.ipoji.com/ipo/govindah-nutrition-ipo",
+   "size": "₹72.08 Cr",
    "src": "ipoji",
    "det": 1
   },
