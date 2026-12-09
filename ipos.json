@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-09T11:12:02.595Z",
+ "updated": "2026-12-09T12:56:32.556Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 52
+   "count": 53
   },
   "ipopremium": {
    "ok": true,
-   "count": 9
+   "count": 7
   }
  },
  "ipos": [
@@ -238,6 +238,17 @@
    "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
    "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
    "size": "8,64,18,887 shares",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "anjali-labtech",
+   "name": "Anjali Labtech",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "logo": "https://media.ipoji.com/ipo/images/anjali-labtech-logo.png",
+   "url": "https://www.ipoji.com/ipo/anjali-labtech-ipo",
+   "size": "₹1,225 Crores",
    "src": "ipoji",
    "det": 1
   },
@@ -691,17 +702,6 @@
    "lot": 83
   },
   {
-   "id": "ip-swara-baby-products-ltd",
-   "name": "Swara Baby Products Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1446/swara-baby-products-ltd",
-   "src": "ipopremium",
-   "lo": 105,
-   "hi": 111,
-   "lot": 135
-  },
-  {
    "id": "ip-monomark-engineering",
    "name": "Monomark Engineering",
    "type": "Mainboard",
@@ -711,6 +711,17 @@
    "lo": 60,
    "hi": 65,
    "lot": 225
+  },
+  {
+   "id": "ip-swara-baby-products-ltd",
+   "name": "Swara Baby Products Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1446/swara-baby-products-ltd",
+   "src": "ipopremium",
+   "lo": 105,
+   "hi": 111,
+   "lot": 135
   },
   {
    "id": "ip-matangi-rubber-ltd",
@@ -755,28 +766,6 @@
    "lo": 181,
    "hi": 191,
    "lot": 78
-  },
-  {
-   "id": "ip-shree-siddhivinayak-greentech-industries-ltd",
-   "name": "Shree Siddhivinayak Greentech Industries Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1444/shree-siddhivinayak-greentech-industries-ltd",
-   "src": "ipopremium",
-   "lo": 130,
-   "hi": 142,
-   "lot": 1000
-  },
-  {
-   "id": "ip-mahanadi-coalfields",
-   "name": "Mahanadi Coalfields",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1434/mahanadi-coalfields",
-   "src": "ipopremium",
-   "lo": 129,
-   "hi": 136,
-   "lot": 110
   }
  ]
 }
