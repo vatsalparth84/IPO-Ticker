@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:49:41.125Z",
+ "updated": "2026-12-09T11:12:02.595Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -227,6 +227,17 @@
    "logo": "https://media.ipoji.com/ipo/images/svatantra-microfin-limited-logo.png",
    "url": "https://www.ipoji.com/ipo/svatantra-microfin-ipo",
    "size": "₹3000 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "carlsberg-india",
+   "name": "Carlsberg India",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
+   "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
+   "size": "8,64,18,887 shares",
    "src": "ipoji",
    "det": 1
   },
@@ -492,17 +503,6 @@
    "logo": "https://media.ipoji.com/ipo/images/sembcorp-green-infra-ltd-logo.png",
    "url": "https://www.ipoji.com/ipo/sembcorp-green-infra-ipo",
    "size": "₹3750 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "carlsberg-india",
-   "name": "Carlsberg India",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
-   "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
-   "size": "8,64,18,887 shares",
    "src": "ipoji",
    "det": 1
   },
