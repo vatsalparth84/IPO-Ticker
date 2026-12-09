@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:56:32.556Z",
+ "updated": "2026-12-09T16:28:32.929Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -220,6 +220,17 @@
    "det": 1
   },
   {
+   "id": "anjali-labtech",
+   "name": "Anjali Labtech",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "logo": "https://media.ipoji.com/ipo/images/anjali-labtech-logo.png",
+   "url": "https://www.ipoji.com/ipo/anjali-labtech-ipo",
+   "size": "₹1,225 Crores",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "svatantra-microfin",
    "name": "Svatantra Microfin",
    "type": "Mainboard",
@@ -238,17 +249,6 @@
    "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
    "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
    "size": "8,64,18,887 shares",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "anjali-labtech",
-   "name": "Anjali Labtech",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/anjali-labtech-logo.png",
-   "url": "https://www.ipoji.com/ipo/anjali-labtech-ipo",
-   "size": "₹1,225 Crores",
    "src": "ipoji",
    "det": 1
   },
