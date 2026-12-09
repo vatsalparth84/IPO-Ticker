@@ -1,48 +1,16 @@
 {
- "updated": "2026-12-08T12:56:18.622Z",
+ "updated": "2026-12-09T00:49:41.125Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 54
+   "count": 52
   },
   "ipopremium": {
    "ok": true,
-   "count": 7
+   "count": 9
   }
  },
  "ipos": [
-  {
-   "id": "monomark-engineering",
-   "name": "Monomark Engineering (India)",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 60,
-   "hi": 65,
-   "lot": 225,
-   "open": "2026-12-02",
-   "close": "2026-12-04",
-   "logo": "https://media.ipoji.com/ipo/monomark-engineering-logo.png",
-   "url": "https://www.ipoji.com/ipo/monomark-engineering-ipo",
-   "size": "₹175.5 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "swara-baby-products",
-   "name": "Swara Baby Products",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 105,
-   "hi": 111,
-   "lot": 135,
-   "open": "2026-12-02",
-   "close": "2026-12-04",
-   "logo": "https://media.ipoji.com/ipo/images/swara-baby-logo.png",
-   "url": "https://www.ipoji.com/ipo/swara-baby-products-ipo",
-   "size": "₹631.69 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
   {
    "id": "encube-ethicals",
    "name": "Encube Ethicals",
@@ -721,6 +689,28 @@
    "lo": 170,
    "hi": 179,
    "lot": 83
+  },
+  {
+   "id": "ip-swara-baby-products-ltd",
+   "name": "Swara Baby Products Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1446/swara-baby-products-ltd",
+   "src": "ipopremium",
+   "lo": 105,
+   "hi": 111,
+   "lot": 135
+  },
+  {
+   "id": "ip-monomark-engineering",
+   "name": "Monomark Engineering",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1451/monomark-engineering",
+   "src": "ipopremium",
+   "lo": 60,
+   "hi": 65,
+   "lot": 225
   },
   {
    "id": "ip-matangi-rubber-ltd",
