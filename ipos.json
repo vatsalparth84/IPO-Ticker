@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:59:18.824Z",
+ "updated": "2026-12-10T23:42:34.442Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -707,6 +707,17 @@
    "det": 1
   },
   {
+   "id": "ip-sillverton-industries-ltd",
+   "name": "Sillverton Industries Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1482/sillverton-industries-ltd",
+   "src": "ipopremium",
+   "lo": 68,
+   "hi": 72,
+   "lot": 208
+  },
+  {
    "id": "ip-social-worth-technologies-ltd",
    "name": "Social Worth Technologies Ltd",
    "type": "Mainboard",
@@ -718,17 +729,6 @@
    "lot": 83
   },
   {
-   "id": "ip-encube-ethicals-ltd",
-   "name": "Encube Ethicals Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
-   "src": "ipopremium",
-   "lo": 625,
-   "hi": 657,
-   "lot": 22
-  },
-  {
    "id": "ip-vishwas-refoils-consumer-ltd",
    "name": "Vishwas Refoils Consumer Ltd",
    "type": "Mainboard",
@@ -738,6 +738,17 @@
    "lo": 85,
    "hi": 90,
    "lot": 1600
+  },
+  {
+   "id": "ip-encube-ethicals-ltd",
+   "name": "Encube Ethicals Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
+   "src": "ipopremium",
+   "lo": 625,
+   "hi": 657,
+   "lot": 22
   },
   {
    "id": "ip-monomark-engineering",
@@ -760,17 +771,6 @@
    "lo": 105,
    "hi": 111,
    "lot": 135
-  },
-  {
-   "id": "ip-matangi-rubber-ltd",
-   "name": "Matangi Rubber Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1454/matangi-rubber-ltd",
-   "src": "ipopremium",
-   "lo": 163,
-   "hi": 172,
-   "lot": 87
   }
  ]
 }
