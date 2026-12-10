@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-10T05:11:13.191Z",
+ "updated": "2026-12-10T07:08:51.664Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 52
+   "count": 53
   },
   "ipopremium": {
    "ok": true,
-   "count": 8
+   "count": 7
   }
  },
  "ipos": [
@@ -381,6 +381,22 @@
    "det": 1
   },
   {
+   "id": "meta-tech-ventures",
+   "name": "Meta Tech Ventures",
+   "type": "SME",
+   "ex": "BSE SME",
+   "lo": 77,
+   "hi": 77,
+   "lot": 1600,
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "logo": "https://media.ipoji.com/ipo/images/meta-techventure-logo.png",
+   "url": "https://www.ipoji.com/ipo/meta-tech-ventures-ipo",
+   "size": "₹16.18 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "sk-finance",
    "name": "SK Finance",
    "type": "Mainboard",
@@ -750,17 +766,6 @@
    "lo": 163,
    "hi": 172,
    "lot": 87
-  },
-  {
-   "id": "ip-a-j-packaging-ltd",
-   "name": "A J Packaging Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1435/a-j-packaging-ltd",
-   "src": "ipopremium",
-   "lo": 175,
-   "hi": 180,
-   "lot": 800
   }
  ]
 }
