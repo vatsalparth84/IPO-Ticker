@@ -1,32 +1,16 @@
 {
- "updated": "2026-12-09T16:28:32.929Z",
+ "updated": "2026-12-10T01:01:23.001Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 53
+   "count": 51
   },
   "ipopremium": {
    "ok": true,
-   "count": 7
+   "count": 9
   }
  },
  "ipos": [
-  {
-   "id": "encube-ethicals",
-   "name": "Encube Ethicals",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 625,
-   "hi": 657,
-   "lot": 22,
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "logo": "https://media.ipoji.com/ipo/images/encube-ethicals-logo.png",
-   "url": "https://www.ipoji.com/ipo/encube-ethicals-ipo",
-   "size": "₹2830 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
   {
    "id": "integris-medtech",
    "name": "Integris Medtech",
@@ -249,22 +233,6 @@
    "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
    "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
    "size": "8,64,18,887 shares",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "vishwas-refoils-consumer",
-   "name": "Vishwas Refoils Consumer",
-   "type": "SME",
-   "ex": "BSE SME",
-   "lo": 85,
-   "hi": 90,
-   "lot": 1600,
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "logo": "https://media.ipoji.com/ipo/images/vishwas_refoils_logo.png",
-   "url": "https://www.ipoji.com/ipo/vishwas-refoils-consumer-ipo",
-   "size": "₹25.78 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -700,6 +668,28 @@
    "lo": 170,
    "hi": 179,
    "lot": 83
+  },
+  {
+   "id": "ip-vishwas-refoils-consumer-ltd",
+   "name": "Vishwas Refoils Consumer Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1456/vishwas-refoils-consumer-ltd",
+   "src": "ipopremium",
+   "lo": 85,
+   "hi": 90,
+   "lot": 1600
+  },
+  {
+   "id": "ip-encube-ethicals-ltd",
+   "name": "Encube Ethicals Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
+   "src": "ipopremium",
+   "lo": 625,
+   "hi": 657,
+   "lot": 22
   },
   {
    "id": "ip-monomark-engineering",
