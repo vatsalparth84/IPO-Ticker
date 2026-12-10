@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-10T07:08:51.664Z",
+ "updated": "2026-12-10T12:59:18.824Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 53
+   "count": 54
   },
   "ipopremium": {
    "ok": true,
-   "count": 7
+   "count": 6
   }
  },
  "ipos": [
@@ -397,6 +397,22 @@
    "det": 1
   },
   {
+   "id": "alps-digital-devices",
+   "name": "Alps Digital Devices",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 112,
+   "hi": 118,
+   "lot": 1200,
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "logo": "https://media.ipoji.com/ipo/images/alps-digital-devices-ltd-logo.png",
+   "url": "https://www.ipoji.com/ipo/alps-digital-devices-ipo",
+   "size": "₹56.75 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "sk-finance",
    "name": "SK Finance",
    "type": "Mainboard",
@@ -689,17 +705,6 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
-  },
-  {
-   "id": "ip-alps-digital-devices-ltd",
-   "name": "Alps Digital Devices Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1452/alps-digital-devices-ltd",
-   "src": "ipopremium",
-   "lo": 112,
-   "hi": 118,
-   "lot": 1200
   },
   {
    "id": "ip-social-worth-technologies-ltd",
