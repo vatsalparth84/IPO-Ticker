@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:08:00.980Z",
+ "updated": "2026-12-11T13:05:42.276Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "ipopremium": {
    "ok": true,
-   "count": 7
+   "count": 6
   }
  },
  "ipos": [
@@ -755,17 +755,6 @@
    "lo": 114,
    "hi": 114,
    "lot": 1200
-  },
-  {
-   "id": "ip-vishwas-refoils-consumer-ltd",
-   "name": "Vishwas Refoils Consumer Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1456/vishwas-refoils-consumer-ltd",
-   "src": "ipopremium",
-   "lo": 85,
-   "hi": 90,
-   "lot": 1600
   }
  ]
 }
