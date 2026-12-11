@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-11T08:22:21.766Z",
+ "updated": "2026-12-11T10:08:00.980Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 52
+   "count": 53
   },
   "ipopremium": {
    "ok": true,
-   "count": 8
+   "count": 7
   }
  },
  "ipos": [
@@ -222,6 +222,17 @@
    "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
    "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
    "size": "8,64,18,887 shares",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "hotel-polo-towers",
+   "name": "Hotel Polo Towers",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "logo": "https://media.ipoji.com/ipo/images/hotel-polo-towers-logo.png",
+   "url": "https://www.ipoji.com/ipo/hotel-polo-towers-ipo",
+   "size": "₹300 Crores Fresh + 71 Lakh shares OFS",
    "src": "ipoji",
    "det": 1
   },
@@ -702,26 +713,15 @@
    "lot": 83
   },
   {
-   "id": "ip-shree-balajee-tapes-packaging-ltd",
-   "name": "Shree Balajee Tapes Packaging Ltd",
+   "id": "ip-integris-medtech-ltd",
+   "name": "Integris Medtech Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1460/shree-balajee-tapes-packaging-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
    "src": "ipopremium",
-   "lo": 114,
-   "hi": 114,
-   "lot": 1200
-  },
-  {
-   "id": "ip-tmc-transformers",
-   "name": "Tmc Transformers",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1459/tmc-transformers",
-   "src": "ipopremium",
-   "lo": 611,
-   "hi": 642,
-   "lot": 23
+   "lo": 450,
+   "hi": 473,
+   "lot": 31
   },
   {
    "id": "ip-travelstack-tech-ltd",
@@ -735,26 +735,26 @@
    "lot": 85
   },
   {
-   "id": "ip-integris-medtech-ltd",
-   "name": "Integris Medtech Ltd",
+   "id": "ip-tmc-transformers",
+   "name": "Tmc Transformers",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1459/tmc-transformers",
    "src": "ipopremium",
-   "lo": 450,
-   "hi": 473,
-   "lot": 31
+   "lo": 611,
+   "hi": 642,
+   "lot": 23
   },
   {
-   "id": "ip-encube-ethicals-ltd",
-   "name": "Encube Ethicals Ltd",
+   "id": "ip-shree-balajee-tapes-packaging-ltd",
+   "name": "Shree Balajee Tapes Packaging Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1460/shree-balajee-tapes-packaging-ltd",
    "src": "ipopremium",
-   "lo": 625,
-   "hi": 657,
-   "lot": 22
+   "lo": 114,
+   "hi": 114,
+   "lot": 1200
   },
   {
    "id": "ip-vishwas-refoils-consumer-ltd",
