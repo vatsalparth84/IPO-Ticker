@@ -1,64 +1,16 @@
 {
- "updated": "2026-12-10T23:42:34.442Z",
+ "updated": "2026-12-11T00:54:42.602Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 54
+   "count": 50
   },
   "ipopremium": {
    "ok": true,
-   "count": 6
+   "count": 10
   }
  },
  "ipos": [
-  {
-   "id": "integris-medtech",
-   "name": "Integris Medtech",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 450,
-   "hi": 473,
-   "lot": 31,
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "logo": "https://media.ipoji.com/ipo/images/integris-medtech-logo.png",
-   "url": "https://www.ipoji.com/ipo/integris-medtech-ipo",
-   "size": "₹1112.6 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "tmc-transformers-india",
-   "name": "Tmc Transformers (India)",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 611,
-   "hi": 642,
-   "lot": 23,
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "logo": "https://media.ipoji.com/ipo/images/tmc-transformers-india-ltd-logo.png",
-   "url": "https://www.ipoji.com/ipo/tmc-transformers-india-ipo",
-   "size": "₹550 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "travelstack-tech",
-   "name": "Travelstack Tech",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 166,
-   "hi": 175,
-   "lot": 85,
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "logo": "https://media.ipoji.com/ipo/images/travelplus-ipo-logo.jpg",
-   "url": "https://www.ipoji.com/ipo/travelstack-tech-ipo",
-   "size": "₹662.65 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
   {
    "id": "gujarat-victory-forging",
    "name": "Gujarat Victory Forging",
@@ -204,6 +156,22 @@
    "det": 1
   },
   {
+   "id": "svatantra-microfin",
+   "name": "Svatantra Microfin",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 104,
+   "hi": 110,
+   "lot": 136,
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "logo": "https://media.ipoji.com/ipo/images/svatantra-microfin-limited-logo.png",
+   "url": "https://www.ipoji.com/ipo/svatantra-microfin-ipo",
+   "size": "₹2115 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "anjali-labtech",
    "name": "Anjali Labtech",
    "type": "Mainboard",
@@ -215,17 +183,6 @@
    "det": 1
   },
   {
-   "id": "svatantra-microfin",
-   "name": "Svatantra Microfin",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/svatantra-microfin-limited-logo.png",
-   "url": "https://www.ipoji.com/ipo/svatantra-microfin-ipo",
-   "size": "₹3000 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
    "id": "carlsberg-india",
    "name": "Carlsberg India",
    "type": "Mainboard",
@@ -233,22 +190,6 @@
    "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
    "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
    "size": "8,64,18,887 shares",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "shree-balajee-tapes-packaging",
-   "name": "Shree Balajee Tapes Packaging",
-   "type": "SME",
-   "ex": "NSE SME",
-   "lo": 114,
-   "hi": 114,
-   "lot": 1200,
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "logo": "https://media.ipoji.com/ipo/images/shree-balajee-tapes-logo.png",
-   "url": "https://www.ipoji.com/ipo/shree-balajee-tapes-packaging-ipo",
-   "size": "₹16.54 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -727,6 +668,50 @@
    "lo": 170,
    "hi": 179,
    "lot": 83
+  },
+  {
+   "id": "ip-integris-medtech-ltd",
+   "name": "Integris Medtech Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
+   "src": "ipopremium",
+   "lo": 450,
+   "hi": 473,
+   "lot": 31
+  },
+  {
+   "id": "ip-travelstack-tech-ltd",
+   "name": "Travelstack Tech Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd",
+   "src": "ipopremium",
+   "lo": 166,
+   "hi": 175,
+   "lot": 85
+  },
+  {
+   "id": "ip-tmc-transformers",
+   "name": "Tmc Transformers",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1459/tmc-transformers",
+   "src": "ipopremium",
+   "lo": 611,
+   "hi": 642,
+   "lot": 23
+  },
+  {
+   "id": "ip-shree-balajee-tapes-packaging-ltd",
+   "name": "Shree Balajee Tapes Packaging Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1460/shree-balajee-tapes-packaging-ltd",
+   "src": "ipopremium",
+   "lo": 114,
+   "hi": 114,
+   "lot": 1200
   },
   {
    "id": "ip-vishwas-refoils-consumer-ltd",
