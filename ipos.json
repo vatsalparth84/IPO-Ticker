@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:25:53.818Z",
+ "updated": "2026-12-11T08:22:21.766Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "ipopremium": {
    "ok": true,
-   "count": 9
+   "count": 8
   }
  },
  "ipos": [
@@ -702,26 +702,15 @@
    "lot": 83
   },
   {
-   "id": "ip-integris-medtech-ltd",
-   "name": "Integris Medtech Ltd",
+   "id": "ip-shree-balajee-tapes-packaging-ltd",
+   "name": "Shree Balajee Tapes Packaging Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1460/shree-balajee-tapes-packaging-ltd",
    "src": "ipopremium",
-   "lo": 450,
-   "hi": 473,
-   "lot": 31
-  },
-  {
-   "id": "ip-travelstack-tech-ltd",
-   "name": "Travelstack Tech Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd",
-   "src": "ipopremium",
-   "lo": 166,
-   "hi": 175,
-   "lot": 85
+   "lo": 114,
+   "hi": 114,
+   "lot": 1200
   },
   {
    "id": "ip-tmc-transformers",
@@ -735,26 +724,26 @@
    "lot": 23
   },
   {
-   "id": "ip-shree-balajee-tapes-packaging-ltd",
-   "name": "Shree Balajee Tapes Packaging Ltd",
+   "id": "ip-travelstack-tech-ltd",
+   "name": "Travelstack Tech Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1460/shree-balajee-tapes-packaging-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd",
    "src": "ipopremium",
-   "lo": 114,
-   "hi": 114,
-   "lot": 1200
+   "lo": 166,
+   "hi": 175,
+   "lot": 85
   },
   {
-   "id": "ip-vishwas-refoils-consumer-ltd",
-   "name": "Vishwas Refoils Consumer Ltd",
+   "id": "ip-integris-medtech-ltd",
+   "name": "Integris Medtech Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1456/vishwas-refoils-consumer-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
    "src": "ipopremium",
-   "lo": 85,
-   "hi": 90,
-   "lot": 1600
+   "lo": 450,
+   "hi": 473,
+   "lot": 31
   },
   {
    "id": "ip-encube-ethicals-ltd",
@@ -768,15 +757,15 @@
    "lot": 22
   },
   {
-   "id": "ip-monomark-engineering",
-   "name": "Monomark Engineering",
+   "id": "ip-vishwas-refoils-consumer-ltd",
+   "name": "Vishwas Refoils Consumer Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1451/monomark-engineering",
+   "url": "https://www.ipopremium.in/view/ipo/1456/vishwas-refoils-consumer-ltd",
    "src": "ipopremium",
-   "lo": 60,
-   "hi": 65,
-   "lot": 225
+   "lo": 85,
+   "hi": 90,
+   "lot": 1600
   }
  ]
 }
