@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11T02:37:17.432Z",
+ "updated": "2026-12-11T04:25:53.818Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 51
+   "count": 52
   },
   "ipopremium": {
    "ok": true,
@@ -184,6 +184,22 @@
    "logo": "https://media.ipoji.com/ipo/images/silverton-industries-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/sillverton-industries-ipo",
    "size": "₹425 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "appl-containers",
+   "name": "Appl Containers",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 774,
+   "hi": 819,
+   "lot": 18,
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "logo": "https://media.ipoji.com/ipo/images/appl-containers-logo.png",
+   "url": "https://www.ipoji.com/ipo/appl-containers-ipo",
+   "size": "₹306.72 Cr",
    "src": "ipoji",
    "det": 1
   },
