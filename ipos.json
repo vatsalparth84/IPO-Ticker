@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-11T00:54:42.602Z",
+ "updated": "2026-12-11T02:37:17.432Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 50
+   "count": 51
   },
   "ipopremium": {
    "ok": true,
-   "count": 10
+   "count": 9
   }
  },
  "ipos": [
@@ -168,6 +168,22 @@
    "logo": "https://media.ipoji.com/ipo/images/svatantra-microfin-limited-logo.png",
    "url": "https://www.ipoji.com/ipo/svatantra-microfin-ipo",
    "size": "₹2115 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "sillverton-industries",
+   "name": "Sillverton Industries",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 68,
+   "hi": 72,
+   "lot": 208,
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "logo": "https://media.ipoji.com/ipo/images/silverton-industries-ipo-logo.png",
+   "url": "https://www.ipoji.com/ipo/sillverton-industries-ipo",
+   "size": "₹425 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -648,15 +664,15 @@
    "det": 1
   },
   {
-   "id": "ip-sillverton-industries-ltd",
-   "name": "Sillverton Industries Ltd",
+   "id": "ip-paptech-corp-ltd",
+   "name": "Paptech Corp Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1482/sillverton-industries-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1483/paptech-corp-ltd",
    "src": "ipopremium",
-   "lo": 68,
-   "hi": 72,
-   "lot": 208
+   "lo": 95,
+   "hi": 100,
+   "lot": 1200
   },
   {
    "id": "ip-social-worth-technologies-ltd",
@@ -745,17 +761,6 @@
    "lo": 60,
    "hi": 65,
    "lot": 225
-  },
-  {
-   "id": "ip-swara-baby-products-ltd",
-   "name": "Swara Baby Products Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1446/swara-baby-products-ltd",
-   "src": "ipopremium",
-   "lo": 105,
-   "hi": 111,
-   "lot": 135
   }
  ]
 }
