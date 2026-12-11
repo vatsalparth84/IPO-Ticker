@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-11T13:05:42.276Z",
+ "updated": "2026-12-11T16:57:06.894Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 53
+   "count": 54
   },
   "ipopremium": {
    "ok": true,
-   "count": 6
+   "count": 5
   }
  },
  "ipos": [
@@ -397,6 +397,22 @@
    "det": 1
   },
   {
+   "id": "paptech-corp",
+   "name": "Paptech Corp",
+   "type": "SME",
+   "ex": "BSE SME",
+   "lo": 95,
+   "hi": 100,
+   "lot": 1200,
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "logo": "https://media.ipoji.com/ipo/images/paptech-corp-ltd-logo.png",
+   "url": "https://www.ipoji.com/ipo/paptech-corp-ipo",
+   "size": "₹39.96 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "sk-finance",
    "name": "SK Finance",
    "type": "Mainboard",
@@ -689,17 +705,6 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
-  },
-  {
-   "id": "ip-paptech-corp-ltd",
-   "name": "Paptech Corp Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1483/paptech-corp-ltd",
-   "src": "ipopremium",
-   "lo": 95,
-   "hi": 100,
-   "lot": 1200
   },
   {
    "id": "ip-social-worth-technologies-ltd",
