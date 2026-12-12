@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-11T18:15:45.079Z",
+ "updated": "2026-12-12T00:55:16.232Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 54
+   "count": 55
   },
   "ipopremium": {
    "ok": true,
-   "count": 5
+   "count": 4
   }
  },
  "ipos": [
@@ -188,6 +188,19 @@
    "det": 1
   },
   {
+   "id": "ujin-pharma",
+   "name": "Ujin Pharma",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "logo": "https://media.ipoji.com/ipo/images/ujin-pharma-ltd-logo.png",
+   "url": "https://www.ipoji.com/ipo/ujin-pharma-ipo",
+   "size": "1,91,51,400 shares",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "appl-containers",
    "name": "Appl Containers",
    "type": "Mainboard",
@@ -200,6 +213,19 @@
    "logo": "https://media.ipoji.com/ipo/images/appl-containers-logo.png",
    "url": "https://www.ipoji.com/ipo/appl-containers-ipo",
    "size": "₹306.72 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "hotel-polo-towers",
+   "name": "Hotel Polo Towers",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "logo": "https://media.ipoji.com/ipo/images/hotel-polo-towers-logo.png",
+   "url": "https://www.ipoji.com/ipo/hotel-polo-towers-ipo",
+   "size": "₹250 Crores Fresh + 62.68 Lakh shares OFS",
    "src": "ipoji",
    "det": 1
   },
@@ -222,17 +248,6 @@
    "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
    "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
    "size": "8,64,18,887 shares",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "hotel-polo-towers",
-   "name": "Hotel Polo Towers",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/hotel-polo-towers-logo.png",
-   "url": "https://www.ipoji.com/ipo/hotel-polo-towers-ipo",
-   "size": "₹300 Crores Fresh + 71 Lakh shares OFS",
    "src": "ipoji",
    "det": 1
   },
@@ -705,16 +720,6 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
-  },
-  {
-   "id": "ip-ujin-pharma-ltd",
-   "name": "Ujin Pharma Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1485/ujin-pharma-ltd",
-   "src": "ipopremium",
-   "lo": 0,
-   "hi": 0
   },
   {
    "id": "ip-social-worth-technologies-ltd",
