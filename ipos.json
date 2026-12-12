@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:22:11.567Z",
+ "updated": "2026-12-12T07:13:00.267Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "ipopremium": {
    "ok": true,
-   "count": 4
+   "count": 3
   }
  },
  "ipos": [
@@ -764,17 +764,6 @@
    "lo": 166,
    "hi": 175,
    "lot": 85
-  },
-  {
-   "id": "ip-tmc-transformers",
-   "name": "Tmc Transformers",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1459/tmc-transformers",
-   "src": "ipopremium",
-   "lo": 611,
-   "hi": 642,
-   "lot": 23
   }
  ]
 }
