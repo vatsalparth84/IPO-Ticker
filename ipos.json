@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:13:00.267Z",
+ "updated": "2026-12-12T12:31:02.197Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -188,6 +188,19 @@
    "det": 1
   },
   {
+   "id": "carlsberg-india",
+   "name": "Carlsberg India",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
+   "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
+   "size": "8,64,18,887 shares",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "appl-containers",
    "name": "Appl Containers",
    "type": "Mainboard",
@@ -248,17 +261,6 @@
    "logo": "https://media.ipoji.com/ipo/images/anjali-labtech-logo.png",
    "url": "https://www.ipoji.com/ipo/anjali-labtech-ipo",
    "size": "₹1,225 Crores",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "carlsberg-india",
-   "name": "Carlsberg India",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
-   "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
-   "size": "8,64,18,887 shares",
    "src": "ipoji",
    "det": 1
   },
