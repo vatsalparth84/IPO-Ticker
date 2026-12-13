@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:31:02.197Z",
+ "updated": "2026-12-13T10:52:46.806Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -156,22 +156,6 @@
    "det": 1
   },
   {
-   "id": "svatantra-microfin",
-   "name": "Svatantra Microfin",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 104,
-   "hi": 110,
-   "lot": 136,
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "logo": "https://media.ipoji.com/ipo/images/svatantra-microfin-limited-logo.png",
-   "url": "https://www.ipoji.com/ipo/svatantra-microfin-ipo",
-   "size": "₹2115 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
    "id": "sillverton-industries",
    "name": "Sillverton Industries",
    "type": "Mainboard",
@@ -188,15 +172,44 @@
    "det": 1
   },
   {
-   "id": "carlsberg-india",
-   "name": "Carlsberg India",
+   "id": "svatantra-microfin",
+   "name": "Svatantra Microfin",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 104,
+   "hi": 110,
+   "lot": 136,
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "logo": "https://media.ipoji.com/ipo/images/svatantra-microfin-limited-logo.png",
+   "url": "https://www.ipoji.com/ipo/svatantra-microfin-ipo",
+   "size": "₹2115 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "ujin-pharma",
+   "name": "Ujin Pharma",
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
-   "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
-   "size": "8,64,18,887 shares",
+   "logo": "https://media.ipoji.com/ipo/images/ujin-pharma-ltd-logo.png",
+   "url": "https://www.ipoji.com/ipo/ujin-pharma-ipo",
+   "size": "1,91,51,400 shares",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "hotel-polo-towers",
+   "name": "Hotel Polo Towers",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "logo": "https://media.ipoji.com/ipo/images/hotel-polo-towers-logo.png",
+   "url": "https://www.ipoji.com/ipo/hotel-polo-towers-ipo",
+   "size": "₹250 Crores Fresh + 62.68 Lakh shares OFS",
    "src": "ipoji",
    "det": 1
   },
@@ -217,28 +230,15 @@
    "det": 1
   },
   {
-   "id": "hotel-polo-towers",
-   "name": "Hotel Polo Towers",
+   "id": "carlsberg-india",
+   "name": "Carlsberg India",
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "logo": "https://media.ipoji.com/ipo/images/hotel-polo-towers-logo.png",
-   "url": "https://www.ipoji.com/ipo/hotel-polo-towers-ipo",
-   "size": "₹250 Crores Fresh + 62.68 Lakh shares OFS",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "ujin-pharma",
-   "name": "Ujin Pharma",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "logo": "https://media.ipoji.com/ipo/images/ujin-pharma-ltd-logo.png",
-   "url": "https://www.ipoji.com/ipo/ujin-pharma-ipo",
-   "size": "1,91,51,400 shares",
+   "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
+   "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
+   "size": "8,64,18,887 shares",
    "src": "ipoji",
    "det": 1
   },
@@ -377,6 +377,22 @@
    "det": 1
   },
   {
+   "id": "paptech-corp",
+   "name": "Paptech Corp",
+   "type": "SME",
+   "ex": "BSE SME",
+   "lo": 95,
+   "hi": 100,
+   "lot": 1200,
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "logo": "https://media.ipoji.com/ipo/images/paptech-corp-ltd-logo.png",
+   "url": "https://www.ipoji.com/ipo/paptech-corp-ipo",
+   "size": "₹39.96 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "dasra-healthcare",
    "name": "Dasra Healthcare",
    "type": "SME",
@@ -421,22 +437,6 @@
    "logo": "https://media.ipoji.com/ipo/images/alps-digital-devices-ltd-logo.png",
    "url": "https://www.ipoji.com/ipo/alps-digital-devices-ipo",
    "size": "₹56.75 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "paptech-corp",
-   "name": "Paptech Corp",
-   "type": "SME",
-   "ex": "BSE SME",
-   "lo": 95,
-   "hi": 100,
-   "lot": 1200,
-   "open": "2026-12-15",
-   "close": "2026-12-17",
-   "logo": "https://media.ipoji.com/ipo/images/paptech-corp-ltd-logo.png",
-   "url": "https://www.ipoji.com/ipo/paptech-corp-ipo",
-   "size": "₹39.96 Cr",
    "src": "ipoji",
    "det": 1
   },
