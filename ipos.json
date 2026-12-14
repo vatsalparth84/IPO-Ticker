@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-14T06:53:01.637Z",
+ "updated": "2026-12-14T09:24:16.906Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 52
+   "count": 53
   },
   "ipopremium": {
    "ok": true,
@@ -254,6 +254,17 @@
    "logo": "https://media.ipoji.com/ipo/images/anjali-labtech-logo.png",
    "url": "https://www.ipoji.com/ipo/anjali-labtech-ipo",
    "size": "₹1,225 Crores",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "sagar-defence-engineering",
+   "name": "Sagar Defence Engineering",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "logo": "https://media.ipoji.com/ipo/images/sagar-defence-engineering-limited-logo.png",
+   "url": "https://www.ipoji.com/ipo/sagar-defence-engineering-ipo",
+   "size": "₹3412 Crores",
    "src": "ipoji",
    "det": 1
   },
