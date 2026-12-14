@@ -1,32 +1,16 @@
 {
- "updated": "2026-12-13T10:52:46.806Z",
+ "updated": "2026-12-14T00:56:35.713Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 56
+   "count": 52
   },
   "ipopremium": {
    "ok": true,
-   "count": 3
+   "count": 7
   }
  },
  "ipos": [
-  {
-   "id": "gujarat-victory-forging",
-   "name": "Gujarat Victory Forging",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 142,
-   "hi": 152,
-   "lot": 98,
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "logo": "https://media.ipoji.com/ipo/images/gujarat-victory-logo.png",
-   "url": "https://www.ipoji.com/ipo/gujarat-victory-forging-ipo",
-   "size": "₹281.2 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
   {
    "id": "milestone-gears",
    "name": "Milestone Gears",
@@ -192,11 +176,14 @@
    "name": "Ujin Pharma",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 145,
+   "hi": 153,
+   "lot": 90,
    "open": "2026-12-17",
    "close": "2026-12-21",
    "logo": "https://media.ipoji.com/ipo/images/ujin-pharma-ltd-logo.png",
    "url": "https://www.ipoji.com/ipo/ujin-pharma-ipo",
-   "size": "1,91,51,400 shares",
+   "size": "₹293.02 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -205,11 +192,14 @@
    "name": "Hotel Polo Towers",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 235,
+   "hi": 268,
+   "lot": 55,
    "open": "2026-12-17",
    "close": "2026-12-21",
    "logo": "https://media.ipoji.com/ipo/images/hotel-polo-towers-logo.png",
    "url": "https://www.ipoji.com/ipo/hotel-polo-towers-ipo",
-   "size": "₹250 Crores Fresh + 62.68 Lakh shares OFS",
+   "size": "₹418 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -234,11 +224,14 @@
    "name": "Carlsberg India",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 404,
+   "hi": 425,
+   "lot": 35,
    "open": "2026-12-17",
    "close": "2026-12-21",
    "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
    "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
-   "size": "8,64,18,887 shares",
+   "size": "₹3672.8 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -261,54 +254,6 @@
    "logo": "https://media.ipoji.com/ipo/images/anjali-labtech-logo.png",
    "url": "https://www.ipoji.com/ipo/anjali-labtech-ipo",
    "size": "₹1,225 Crores",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "yogiraj-powertech",
-   "name": "Yogiraj Powertech",
-   "type": "SME",
-   "ex": "NSE SME",
-   "lo": 81,
-   "hi": 81,
-   "lot": 1600,
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "logo": "https://media.ipoji.com/ipo/images/yogiraj-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/yogiraj-powertech-ipo",
-   "size": "₹52.73 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "shreyas-fabtech",
-   "name": "Shreyas Fabtech",
-   "type": "SME",
-   "ex": "NSE SME",
-   "lo": 66,
-   "hi": 70,
-   "lot": 2000,
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "logo": "https://media.ipoji.com/ipo/images/shreyas-fabtech-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/shreyas-fabtech-ipo",
-   "size": "₹40.4 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "cloud-interiors",
-   "name": "Cloud Interiors",
-   "type": "SME",
-   "ex": "BSE SME",
-   "lo": 64,
-   "hi": 66,
-   "lot": 2000,
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "logo": "https://media.ipoji.com/ipo/images/cloud-interiors-logo.png",
-   "url": "https://www.ipoji.com/ipo/cloud-interiors-ipo",
-   "size": "₹43.03 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -744,6 +689,50 @@
    "lo": 170,
    "hi": 179,
    "lot": 83
+  },
+  {
+   "id": "ip-gujarat-victory-forging-ltd",
+   "name": "Gujarat Victory Forging Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1462/gujarat-victory-forging-ltd",
+   "src": "ipopremium",
+   "lo": 142,
+   "hi": 152,
+   "lot": 98
+  },
+  {
+   "id": "ip-shreyas-fabtech-ltd",
+   "name": "Shreyas Fabtech Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd",
+   "src": "ipopremium",
+   "lo": 66,
+   "hi": 70,
+   "lot": 2000
+  },
+  {
+   "id": "ip-cloud-interiors-ltd",
+   "name": "Cloud Interiors Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1464/cloud-interiors-ltd",
+   "src": "ipopremium",
+   "lo": 64,
+   "hi": 66,
+   "lot": 2000
+  },
+  {
+   "id": "ip-yogiraj-powertech-ltd",
+   "name": "Yogiraj Powertech Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1465/yogiraj-powertech-ltd",
+   "src": "ipopremium",
+   "lo": 81,
+   "hi": 81,
+   "lot": 1600
   },
   {
    "id": "ip-integris-medtech-ltd",
