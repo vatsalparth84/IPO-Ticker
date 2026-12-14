@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-14T09:24:16.906Z",
+ "updated": "2026-12-14T15:23:54.779Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 53
+   "count": 55
   },
   "ipopremium": {
    "ok": true,
-   "count": 7
+   "count": 5
   }
  },
  "ipos": [
@@ -397,6 +397,38 @@
    "det": 1
   },
   {
+   "id": "harit-industries",
+   "name": "Harit Industries",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 114,
+   "hi": 120,
+   "lot": 1200,
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "logo": "https://media.ipoji.com/ipo/images/harit_industries_logo.png",
+   "url": "https://www.ipoji.com/ipo/harit-industries-ipo",
+   "size": "₹70 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "apar-advertisers",
+   "name": "Apar Advertisers",
+   "type": "SME",
+   "ex": "BSE SME",
+   "lo": 71,
+   "hi": 75,
+   "lot": 1600,
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "logo": "https://media.ipoji.com/ipo/images/apar_advertisers_ipo.png",
+   "url": "https://www.ipoji.com/ipo/apar-advertisers-ipo",
+   "size": "₹18.74 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "sk-finance",
    "name": "SK Finance",
    "type": "Mainboard",
@@ -689,28 +721,6 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
-  },
-  {
-   "id": "ip-apar-advertisers-ltd",
-   "name": "Apar Advertisers Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1487/apar-advertisers-ltd",
-   "src": "ipopremium",
-   "lo": 71,
-   "hi": 75,
-   "lot": 1600
-  },
-  {
-   "id": "ip-harit-industries-ltd",
-   "name": "Harit Industries Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1488/harit-industries-ltd",
-   "src": "ipopremium",
-   "lo": 114,
-   "hi": 120,
-   "lot": 1200
   },
   {
    "id": "ip-social-worth-technologies-ltd",
