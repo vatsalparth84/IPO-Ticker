@@ -1,48 +1,16 @@
 {
- "updated": "2026-12-14T15:23:54.779Z",
+ "updated": "2026-12-15T01:08:00.723Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 55
+   "count": 52
   },
   "ipopremium": {
    "ok": true,
-   "count": 5
+   "count": 8
   }
  },
  "ipos": [
-  {
-   "id": "milestone-gears",
-   "name": "Milestone Gears",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 211,
-   "hi": 222,
-   "lot": 67,
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "logo": "https://media.ipoji.com/ipo/images/milestone-gears-logo.png",
-   "url": "https://www.ipoji.com/ipo/milestone-gears-ipo",
-   "size": "₹975 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "mehta-hitech",
-   "name": "Mehta Hitech Industries",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 225,
-   "hi": 240,
-   "lot": 60,
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "logo": "https://media.ipoji.com/ipo/images/mehta-hitech-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/mehta-hitech-ipo",
-   "size": "₹153.5 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
   {
    "id": "veritas-finance",
    "name": "Veritas Finance",
@@ -236,6 +204,22 @@
    "det": 1
   },
   {
+   "id": "anjali-labtech",
+   "name": "Anjali Labtech",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 512,
+   "hi": 539,
+   "lot": 27,
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "logo": "https://media.ipoji.com/ipo/images/anjali-labtech-logo.png",
+   "url": "https://www.ipoji.com/ipo/anjali-labtech-ipo",
+   "size": "₹1100 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "ndr-invit-trust-invit-details",
    "name": "NDR InvIT Trust  InvIT Details",
    "type": "Mainboard",
@@ -247,17 +231,6 @@
    "src": "ipoji"
   },
   {
-   "id": "anjali-labtech",
-   "name": "Anjali Labtech",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/anjali-labtech-logo.png",
-   "url": "https://www.ipoji.com/ipo/anjali-labtech-ipo",
-   "size": "₹1,225 Crores",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
    "id": "sagar-defence-engineering",
    "name": "Sagar Defence Engineering",
    "type": "Mainboard",
@@ -265,22 +238,6 @@
    "logo": "https://media.ipoji.com/ipo/images/sagar-defence-engineering-limited-logo.png",
    "url": "https://www.ipoji.com/ipo/sagar-defence-engineering-ipo",
    "size": "₹3412 Crores",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "mother-agri-food",
-   "name": "Mother Agri Food",
-   "type": "SME",
-   "ex": "BSE SME",
-   "lo": 40,
-   "hi": 42,
-   "lot": 3000,
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "logo": "https://media.ipoji.com/ipo/images/mother-agri-logo.png",
-   "url": "https://www.ipoji.com/ipo/mother-agri-food-ipo",
-   "size": "₹26.57 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -732,6 +689,39 @@
    "lo": 170,
    "hi": 179,
    "lot": 83
+  },
+  {
+   "id": "ip-milestone-gears-ltd",
+   "name": "Milestone Gears Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1418/milestone-gears-ltd",
+   "src": "ipopremium",
+   "lo": 211,
+   "hi": 222,
+   "lot": 67
+  },
+  {
+   "id": "ip-mother-agri-food-ltd",
+   "name": "Mother Agri Food Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1467/mother-agri-food-ltd",
+   "src": "ipopremium",
+   "lo": 40,
+   "hi": 42,
+   "lot": 3000
+  },
+  {
+   "id": "ip-mehta-hitech-industries-ltd",
+   "name": "Mehta Hitech Industries Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1463/mehta-hitech-industries-ltd",
+   "src": "ipopremium",
+   "lo": 225,
+   "hi": 240,
+   "lot": 60
   },
   {
    "id": "ip-gujarat-victory-forging-ltd",
