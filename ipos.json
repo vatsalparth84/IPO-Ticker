@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:07:16.385Z",
+ "updated": "2026-12-15T09:30:35.888Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -683,6 +683,17 @@
    "det": 1
   },
   {
+   "id": "ip-transline-technologies-ltd",
+   "name": "Transline Technologies Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1489/transline-technologies-ltd",
+   "src": "ipopremium",
+   "lo": 265,
+   "hi": 280,
+   "lot": 53
+  },
+  {
    "id": "ip-social-worth-technologies-ltd",
    "name": "Social Worth Technologies Ltd",
    "type": "Mainboard",
@@ -758,17 +769,6 @@
    "lo": 64,
    "hi": 66,
    "lot": 2000
-  },
-  {
-   "id": "ip-yogiraj-powertech-ltd",
-   "name": "Yogiraj Powertech Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1465/yogiraj-powertech-ltd",
-   "src": "ipopremium",
-   "lo": 81,
-   "hi": 81,
-   "lot": 1600
   }
  ]
 }
