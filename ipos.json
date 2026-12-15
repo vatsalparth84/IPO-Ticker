@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:08:00.723Z",
+ "updated": "2026-12-15T05:07:32.531Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -224,6 +224,9 @@
    "name": "NDR InvIT Trust  InvIT Details",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "lo": 144,
+   "hi": 145,
+   "lot": 103,
    "open": "2026-12-18",
    "close": "2026-12-22",
    "logo": "https://media.ipoji.com/ipo/images/ndr-invit-trust-logo.png",
