@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:07:32.531Z",
+ "updated": "2026-12-15T07:07:16.385Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -204,6 +204,20 @@
    "det": 1
   },
   {
+   "id": "ndr-invit-trust-invit-details",
+   "name": "NDR InvIT Trust  InvIT Details",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 144,
+   "hi": 145,
+   "lot": 103,
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "logo": "https://media.ipoji.com/ipo/images/ndr-invit-trust-logo.png",
+   "size": "₹750 Crores",
+   "src": "ipoji"
+  },
+  {
    "id": "anjali-labtech",
    "name": "Anjali Labtech",
    "type": "Mainboard",
@@ -218,20 +232,6 @@
    "size": "₹1100 Cr",
    "src": "ipoji",
    "det": 1
-  },
-  {
-   "id": "ndr-invit-trust-invit-details",
-   "name": "NDR InvIT Trust  InvIT Details",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 144,
-   "hi": 145,
-   "lot": 103,
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "logo": "https://media.ipoji.com/ipo/images/ndr-invit-trust-logo.png",
-   "size": "₹750 Crores",
-   "src": "ipoji"
   },
   {
    "id": "sagar-defence-engineering",
