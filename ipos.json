@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15T09:30:35.888Z",
+ "updated": "2026-12-15T11:07:26.928Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 52
+   "count": 53
   },
   "ipopremium": {
    "ok": true,
-   "count": 8
+   "count": 7
   }
  },
  "ipos": [
@@ -241,6 +241,17 @@
    "logo": "https://media.ipoji.com/ipo/images/sagar-defence-engineering-limited-logo.png",
    "url": "https://www.ipoji.com/ipo/sagar-defence-engineering-ipo",
    "size": "₹3412 Crores",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "transline-technologies",
+   "name": "Transline Technologies",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "logo": "https://media.ipoji.com/ipo/images/transline-tech-logo.png",
+   "url": "https://www.ipoji.com/ipo/transline-technologies-ipo",
+   "size": "1,61,91,500 shares",
    "src": "ipoji",
    "det": 1
   },
@@ -681,17 +692,6 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
-  },
-  {
-   "id": "ip-transline-technologies-ltd",
-   "name": "Transline Technologies Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1489/transline-technologies-ltd",
-   "src": "ipopremium",
-   "lo": 265,
-   "hi": 280,
-   "lot": 53
   },
   {
    "id": "ip-social-worth-technologies-ltd",
