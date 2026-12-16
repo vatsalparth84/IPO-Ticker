@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T06:45:27.254Z",
+ "updated": "2026-12-16T07:46:17.188Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 49
+   "count": 51
   },
   "ipopremium": {
    "ok": true,
-   "count": 11
+   "count": 10
   }
  },
  "ipos": [
@@ -198,6 +198,32 @@
    "logo": "https://media.ipoji.com/ipo/images/anjali-labtech-logo.png",
    "url": "https://www.ipoji.com/ipo/anjali-labtech-ipo",
    "size": "₹1100 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "supreet-chemicals",
+   "name": "Supreet Chemicals IPO",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "logo": "https://media.ipoji.com/ipo/images/supreet-chemicals-logo.png",
+   "url": "https://www.ipoji.com/ipo/supreet-chemicals-ipo",
+   "size": "₹400 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "krishna-buildspace",
+   "name": "Krishna Buildspace IPO",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "logo": "https://media.ipoji.com/ipo/images/krishna-buildspace-logo.png",
+   "url": "https://www.ipoji.com/ipo/krishna-buildspace-ipo",
+   "size": "99,00,000 shares",
    "src": "ipoji",
    "det": 1
   },
@@ -652,6 +678,17 @@
    "lot": 83
   },
   {
+   "id": "ip-veritas-finance-ltd",
+   "name": "Veritas Finance Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1471/veritas-finance-ltd",
+   "src": "ipopremium",
+   "lo": 333,
+   "hi": 351,
+   "lot": 42
+  },
+  {
    "id": "ip-aditya-creative-ornaments-ltd",
    "name": "Aditya Creative Ornaments Ltd",
    "type": "Mainboard",
@@ -672,17 +709,6 @@
    "lo": 123,
    "hi": 130,
    "lot": 115
-  },
-  {
-   "id": "ip-veritas-finance-ltd",
-   "name": "Veritas Finance Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1471/veritas-finance-ltd",
-   "src": "ipopremium",
-   "lo": 333,
-   "hi": 351,
-   "lot": 42
   },
   {
    "id": "ip-sobo-films-holdings-ltd",
@@ -738,17 +764,6 @@
    "lo": 66,
    "hi": 70,
    "lot": 2000
-  },
-  {
-   "id": "ip-gujarat-victory-forging-ltd",
-   "name": "Gujarat Victory Forging Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1462/gujarat-victory-forging-ltd",
-   "src": "ipopremium",
-   "lo": 142,
-   "hi": 152,
-   "lot": 98
   }
  ]
 }
