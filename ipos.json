@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T14:38:02.466Z",
+ "updated": "2026-12-16T16:06:14.507Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 52
+   "count": 53
   },
   "ipopremium": {
    "ok": true,
-   "count": 7
+   "count": 6
   }
  },
  "ipos": [
@@ -383,6 +383,22 @@
    "det": 1
   },
   {
+   "id": "ecofuel-systems-india",
+   "name": "Ecofuel Systems India IPO",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 102,
+   "hi": 108,
+   "lot": 1200,
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "logo": "https://media.ipoji.com/ipo/images/ecofuel-logo.png",
+   "url": "https://www.ipoji.com/ipo/ecofuel-systems-india-ipo",
+   "size": "₹64.83 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "sk-finance",
    "name": "SK Finance",
    "type": "Mainboard",
@@ -675,17 +691,6 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
-  },
-  {
-   "id": "ip-ecofuel-systems-ltd",
-   "name": "Ecofuel Systems Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1490/ecofuel-systems-ltd",
-   "src": "ipopremium",
-   "lo": 102,
-   "hi": 108,
-   "lot": 1200
   },
   {
    "id": "ip-social-worth-technologies-ltd",
