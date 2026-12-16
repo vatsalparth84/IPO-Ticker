@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:36:23.367Z",
+ "updated": "2026-12-16T06:45:27.254Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -630,6 +630,17 @@
    "det": 1
   },
   {
+   "id": "ip-ecofuel-systems-ltd",
+   "name": "Ecofuel Systems Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1490/ecofuel-systems-ltd",
+   "src": "ipopremium",
+   "lo": 102,
+   "hi": 108,
+   "lot": 1200
+  },
+  {
    "id": "ip-social-worth-technologies-ltd",
    "name": "Social Worth Technologies Ltd",
    "type": "Mainboard",
@@ -718,17 +729,6 @@
    "lot": 60
   },
   {
-   "id": "ip-gujarat-victory-forging-ltd",
-   "name": "Gujarat Victory Forging Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1462/gujarat-victory-forging-ltd",
-   "src": "ipopremium",
-   "lo": 142,
-   "hi": 152,
-   "lot": 98
-  },
-  {
    "id": "ip-shreyas-fabtech-ltd",
    "name": "Shreyas Fabtech Ltd",
    "type": "Mainboard",
@@ -740,15 +740,15 @@
    "lot": 2000
   },
   {
-   "id": "ip-cloud-interiors-ltd",
-   "name": "Cloud Interiors Ltd",
+   "id": "ip-gujarat-victory-forging-ltd",
+   "name": "Gujarat Victory Forging Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1464/cloud-interiors-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1462/gujarat-victory-forging-ltd",
    "src": "ipopremium",
-   "lo": 64,
-   "hi": 66,
-   "lot": 2000
+   "lo": 142,
+   "hi": 152,
+   "lot": 98
   }
  ]
 }
