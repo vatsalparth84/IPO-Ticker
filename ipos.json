@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T13:42:53.962Z",
+ "updated": "2026-12-16T14:38:02.466Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 51
+   "count": 52
   },
   "ipopremium": {
    "ok": true,
-   "count": 8
+   "count": 7
   }
  },
  "ipos": [
@@ -367,6 +367,22 @@
    "det": 1
   },
   {
+   "id": "neptune-holidays",
+   "name": "Neptune Holidays IPO",
+   "type": "SME",
+   "ex": "BSE SME",
+   "lo": 68,
+   "hi": 72,
+   "lot": 1600,
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "logo": "https://media.ipoji.com/ipo/images/neptune-holidays-logo.png",
+   "url": "https://www.ipoji.com/ipo/neptune-holidays-ipo",
+   "size": "₹33.18 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "sk-finance",
    "name": "SK Finance",
    "type": "Mainboard",
@@ -659,17 +675,6 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
-  },
-  {
-   "id": "ip-neptune-holidays-ltd",
-   "name": "Neptune Holidays Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1491/neptune-holidays-ltd",
-   "src": "ipopremium",
-   "lo": 68,
-   "hi": 72,
-   "lot": 1600
   },
   {
    "id": "ip-ecofuel-systems-ltd",
