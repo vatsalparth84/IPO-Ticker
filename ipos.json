@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:46:17.188Z",
+ "updated": "2026-12-16T08:41:38.820Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "ipopremium": {
    "ok": true,
-   "count": 10
+   "count": 9
   }
  },
  "ipos": [
@@ -656,6 +656,17 @@
    "det": 1
   },
   {
+   "id": "ip-neptune-holidays-ltd",
+   "name": "Neptune Holidays Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1491/neptune-holidays-ltd",
+   "src": "ipopremium",
+   "lo": 68,
+   "hi": 72,
+   "lot": 1600
+  },
+  {
    "id": "ip-ecofuel-systems-ltd",
    "name": "Ecofuel Systems Ltd",
    "type": "Mainboard",
@@ -700,17 +711,6 @@
    "lot": 1200
   },
   {
-   "id": "ip-incred-holdings-ltd",
-   "name": "Incred Holdings Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1466/incred-holdings-ltd",
-   "src": "ipopremium",
-   "lo": 123,
-   "hi": 130,
-   "lot": 115
-  },
-  {
    "id": "ip-sobo-films-holdings-ltd",
    "name": "Sobo Films Holdings Ltd",
    "type": "Mainboard",
@@ -720,6 +720,17 @@
    "lo": 81,
    "hi": 81,
    "lot": 1600
+  },
+  {
+   "id": "ip-incred-holdings-ltd",
+   "name": "Incred Holdings Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1466/incred-holdings-ltd",
+   "src": "ipopremium",
+   "lo": 123,
+   "hi": 130,
+   "lot": 115
   },
   {
    "id": "ip-milestone-gears-ltd",
@@ -733,17 +744,6 @@
    "lot": 67
   },
   {
-   "id": "ip-mother-agri-food-ltd",
-   "name": "Mother Agri Food Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1467/mother-agri-food-ltd",
-   "src": "ipopremium",
-   "lo": 40,
-   "hi": 42,
-   "lot": 3000
-  },
-  {
    "id": "ip-mehta-hitech-industries-ltd",
    "name": "Mehta Hitech Industries Ltd",
    "type": "Mainboard",
@@ -753,17 +753,6 @@
    "lo": 225,
    "hi": 240,
    "lot": 60
-  },
-  {
-   "id": "ip-shreyas-fabtech-ltd",
-   "name": "Shreyas Fabtech Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd",
-   "src": "ipopremium",
-   "lo": 66,
-   "hi": 70,
-   "lot": 2000
   }
  ]
 }
