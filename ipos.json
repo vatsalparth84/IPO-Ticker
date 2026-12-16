@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:33:09.805Z",
+ "updated": "2026-12-16T13:42:53.962Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "ipopremium": {
    "ok": true,
-   "count": 9
+   "count": 8
   }
  },
  "ipos": [
@@ -747,17 +747,6 @@
    "lo": 211,
    "hi": 222,
    "lot": 67
-  },
-  {
-   "id": "ip-mehta-hitech-industries-ltd",
-   "name": "Mehta Hitech Industries Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1463/mehta-hitech-industries-ltd",
-   "src": "ipopremium",
-   "lo": 225,
-   "hi": 240,
-   "lot": 60
   }
  ]
 }
