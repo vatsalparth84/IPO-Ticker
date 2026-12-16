@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:41:38.820Z",
+ "updated": "2026-12-16T12:33:09.805Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -202,6 +202,22 @@
    "det": 1
   },
   {
+   "id": "sagar-defence-engineering",
+   "name": "Sagar Defence Engineering",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 92,
+   "hi": 98,
+   "lot": 152,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "logo": "https://media.ipoji.com/ipo/images/sagar-defence-engineering-limited-logo.png",
+   "url": "https://www.ipoji.com/ipo/sagar-defence-engineering-ipo",
+   "size": "₹3412 Crores",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "supreet-chemicals",
    "name": "Supreet Chemicals IPO",
    "type": "Mainboard",
@@ -224,17 +240,6 @@
    "logo": "https://media.ipoji.com/ipo/images/krishna-buildspace-logo.png",
    "url": "https://www.ipoji.com/ipo/krishna-buildspace-ipo",
    "size": "99,00,000 shares",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "sagar-defence-engineering",
-   "name": "Sagar Defence Engineering",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "logo": "https://media.ipoji.com/ipo/images/sagar-defence-engineering-limited-logo.png",
-   "url": "https://www.ipoji.com/ipo/sagar-defence-engineering-ipo",
-   "size": "₹3412 Crores",
    "src": "ipoji",
    "det": 1
   },
