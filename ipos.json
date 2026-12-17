@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:08:55.065Z",
+ "updated": "2026-12-17T07:29:39.525Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -667,6 +667,17 @@
    "det": 1
   },
   {
+   "id": "ip-maharaja-polyfab-ltd",
+   "name": "Maharaja Polyfab Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1494/maharaja-polyfab-ltd",
+   "src": "ipopremium",
+   "lo": 84,
+   "hi": 84,
+   "lot": 1600
+  },
+  {
    "id": "ip-lalbaba-engineering-ltd",
    "name": "Lalbaba Engineering Ltd",
    "type": "Mainboard",
@@ -742,17 +753,6 @@
    "lo": 211,
    "hi": 222,
    "lot": 67
-  },
-  {
-   "id": "ip-mehta-hitech-industries-ltd",
-   "name": "Mehta Hitech Industries Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1463/mehta-hitech-industries-ltd",
-   "src": "ipopremium",
-   "lo": 225,
-   "hi": 240,
-   "lot": 60
   }
  ]
 }
