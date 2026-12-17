@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:29:19.044Z",
+ "updated": "2026-12-17T17:05:02.578Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -222,6 +222,8 @@
    "name": "Transline Technologies",
    "type": "Mainboard",
    "ex": "NSE · BSE",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
    "logo": "https://media.ipoji.com/ipo/images/transline-tech-logo.png",
    "url": "https://www.ipoji.com/ipo/transline-technologies-ipo",
    "size": "1,61,91,500 shares",
