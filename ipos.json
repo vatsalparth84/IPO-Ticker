@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:24:36.581Z",
+ "updated": "2026-12-17T02:10:41.495Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -174,14 +174,14 @@
    "name": "Sagar Defence Engineering",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "lo": 92,
+   "lo": 93,
    "hi": 98,
-   "lot": 152,
+   "lot": 153,
    "open": "2026-12-22",
    "close": "2026-12-24",
    "logo": "https://media.ipoji.com/ipo/images/sagar-defence-engineering-limited-logo.png",
    "url": "https://www.ipoji.com/ipo/sagar-defence-engineering-ipo",
-   "size": "₹3400 Crores",
+   "size": "₹3409.5 Cr",
    "src": "ipoji",
    "det": 1
   },
