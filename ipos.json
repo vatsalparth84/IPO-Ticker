@@ -1,48 +1,16 @@
 {
- "updated": "2026-12-16T19:56:30.758Z",
+ "updated": "2026-12-17T00:24:36.581Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 53
+   "count": 51
   },
   "ipopremium": {
    "ok": true,
-   "count": 6
+   "count": 7
   }
  },
  "ipos": [
-  {
-   "id": "fibe",
-   "name": "Fibe",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 170,
-   "hi": 179,
-   "lot": 83,
-   "open": "2026-12-10",
-   "close": "2026-12-14",
-   "logo": "https://media.ipoji.com/ipo/images/fibe-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/fibe-ipo",
-   "size": "₹1418.39 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "lalbaba-engineering",
-   "name": "Lalbaba Engineering",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 400,
-   "hi": 422,
-   "lot": 35,
-   "open": "2026-12-10",
-   "close": "2026-12-14",
-   "logo": "https://media.ipoji.com/ipo/images/lalbaba-engineering-logo.png",
-   "url": "https://www.ipoji.com/ipo/lalbaba-engineering-ipo",
-   "size": "₹967 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
   {
    "id": "atomberg-technologies",
    "name": "Atomberg Technologies",
@@ -697,6 +665,17 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
+  },
+  {
+   "id": "ip-lalbaba-engineering-ltd",
+   "name": "Lalbaba Engineering Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1472/lalbaba-engineering-ltd",
+   "src": "ipopremium",
+   "lo": 400,
+   "hi": 422,
+   "lot": 35
   },
   {
    "id": "ip-social-worth-technologies-ltd",
