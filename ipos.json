@@ -1,48 +1,16 @@
 {
- "updated": "2026-12-17T17:56:59.162Z",
+ "updated": "2026-12-18T00:23:56.822Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 51
+   "count": 48
   },
   "ipopremium": {
    "ok": true,
-   "count": 7
+   "count": 10
   }
  },
  "ipos": [
-  {
-   "id": "atomberg-technologies",
-   "name": "Atomberg Technologies",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 120,
-   "hi": 127,
-   "lot": 118,
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "logo": "https://media.ipoji.com/ipo/images/atomberg-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/atomberg-technologies-ipo",
-   "size": "₹1329.57 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "oyo",
-   "name": "Oravel Stays (OYO IPO)",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 12,
-   "hi": 13,
-   "lot": 1153,
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "logo": "https://media.ipoji.com/ipo/images/oravel-oyo-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/oyo-ipo",
-   "size": "₹3350 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
   {
    "id": "sillverton-industries",
    "name": "Sillverton Industries",
@@ -227,22 +195,6 @@
    "logo": "https://media.ipoji.com/ipo/images/transline-tech-logo.png",
    "url": "https://www.ipoji.com/ipo/transline-technologies-ipo",
    "size": "1,61,91,500 shares",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "govindah-nutrition",
-   "name": "Govindah Nutrition",
-   "type": "SME",
-   "ex": "BSE SME",
-   "lo": 169,
-   "hi": 178,
-   "lot": 800,
-   "open": "2026-12-11",
-   "close": "2026-12-15",
-   "logo": "https://media.ipoji.com/ipo/images/govindah-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/govindah-nutrition-ipo",
-   "size": "₹72.08 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -678,6 +630,39 @@
    "lo": 84,
    "hi": 84,
    "lot": 1600
+  },
+  {
+   "id": "ip-oravel-stays-ltd",
+   "name": "Oravel Stays Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd",
+   "src": "ipopremium",
+   "lo": 12,
+   "hi": 13,
+   "lot": 1153
+  },
+  {
+   "id": "ip-govindah-nutrition-ltd",
+   "name": "Govindah Nutrition Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1474/govindah-nutrition-ltd",
+   "src": "ipopremium",
+   "lo": 169,
+   "hi": 178,
+   "lot": 800
+  },
+  {
+   "id": "ip-atomberg-technologies-ltd",
+   "name": "Atomberg Technologies Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1473/atomberg-technologies-ltd",
+   "src": "ipopremium",
+   "lo": 120,
+   "hi": 127,
+   "lot": 118
   },
   {
    "id": "ip-social-worth-technologies-ltd",
