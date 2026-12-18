@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:11:38.387Z",
+ "updated": "2026-12-18T20:28:22.148Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -626,10 +626,7 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1494/maharaja-polyfab-ltd",
-   "src": "ipopremium",
-   "lo": 84,
-   "hi": 84,
-   "lot": 1600
+   "src": "ipopremium"
   },
   {
    "id": "ip-oravel-stays-ltd",
@@ -637,10 +634,7 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd",
-   "src": "ipopremium",
-   "lo": 12,
-   "hi": 13,
-   "lot": 1153
+   "src": "ipopremium"
   },
   {
    "id": "ip-govindah-nutrition-ltd",
@@ -648,10 +642,7 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1474/govindah-nutrition-ltd",
-   "src": "ipopremium",
-   "lo": 169,
-   "hi": 178,
-   "lot": 800
+   "src": "ipopremium"
   },
   {
    "id": "ip-atomberg-technologies-ltd",
@@ -659,10 +650,7 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1473/atomberg-technologies-ltd",
-   "src": "ipopremium",
-   "lo": 120,
-   "hi": 127,
-   "lot": 118
+   "src": "ipopremium"
   },
   {
    "id": "ip-social-worth-technologies-ltd",
@@ -670,10 +658,7 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1469/social-worth-technologies-ltd",
-   "src": "ipopremium",
-   "lo": 170,
-   "hi": 179,
-   "lot": 83
+   "src": "ipopremium"
   },
   {
    "id": "ip-lalbaba-engineering-ltd",
@@ -681,10 +666,7 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1472/lalbaba-engineering-ltd",
-   "src": "ipopremium",
-   "lo": 400,
-   "hi": 422,
-   "lot": 35
+   "src": "ipopremium"
   },
   {
    "id": "ip-veritas-finance-ltd",
@@ -692,10 +674,7 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1471/veritas-finance-ltd",
-   "src": "ipopremium",
-   "lo": 333,
-   "hi": 351,
-   "lot": 42
+   "src": "ipopremium"
   },
   {
    "id": "ip-aditya-creative-ornaments-ltd",
@@ -703,10 +682,7 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1468/aditya-creative-ornaments-ltd",
-   "src": "ipopremium",
-   "lo": 101,
-   "hi": 106,
-   "lot": 1200
+   "src": "ipopremium"
   },
   {
    "id": "ip-incred-holdings-ltd",
@@ -714,10 +690,7 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1466/incred-holdings-ltd",
-   "src": "ipopremium",
-   "lo": 123,
-   "hi": 130,
-   "lot": 115
+   "src": "ipopremium"
   },
   {
    "id": "ip-sobo-films-holdings-ltd",
@@ -725,10 +698,7 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1470/sobo-films-holdings-ltd",
-   "src": "ipopremium",
-   "lo": 81,
-   "hi": 81,
-   "lot": 1600
+   "src": "ipopremium"
   }
  ]
 }
