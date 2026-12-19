@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T20:28:22.148Z",
+ "updated": "2026-12-19T03:03:19.848Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 48
+   "count": 49
   },
   "ipopremium": {
    "ok": true,
-   "count": 10
+   "count": 9
   }
  },
  "ipos": [
@@ -327,6 +327,22 @@
    "det": 1
   },
   {
+   "id": "maharaja-polyfab",
+   "name": "Maharaja Polyfab IPO",
+   "type": "SME",
+   "ex": "BSE SME",
+   "lo": 84,
+   "hi": 84,
+   "lot": 1600,
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "logo": "https://media.ipoji.com/ipo/images/maharaja-polyfab-logo.png",
+   "url": "https://www.ipoji.com/ipo/maharaja-polyfab-ipo",
+   "size": "₹47.47 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "sk-finance",
    "name": "SK Finance",
    "type": "Mainboard",
@@ -619,14 +635,6 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
-  },
-  {
-   "id": "ip-maharaja-polyfab-ltd",
-   "name": "Maharaja Polyfab Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1494/maharaja-polyfab-ltd",
-   "src": "ipopremium"
   },
   {
    "id": "ip-oravel-stays-ltd",
