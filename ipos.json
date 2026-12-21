@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:24:27.848Z",
+ "updated": "2026-12-21T07:50:16.865Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -640,6 +640,14 @@
    "det": 1
   },
   {
+   "id": "ip-conceptia-technologies-ltd",
+   "name": "Conceptia Technologies Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1495/conceptia-technologies-ltd",
+   "src": "ipopremium"
+  },
+  {
    "id": "ip-oravel-stays-ltd",
    "name": "Oravel Stays Ltd",
    "type": "Mainboard",
@@ -664,19 +672,19 @@
    "src": "ipopremium"
   },
   {
-   "id": "ip-social-worth-technologies-ltd",
-   "name": "Social Worth Technologies Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1469/social-worth-technologies-ltd",
-   "src": "ipopremium"
-  },
-  {
    "id": "ip-lalbaba-engineering-ltd",
    "name": "Lalbaba Engineering Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1472/lalbaba-engineering-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-social-worth-technologies-ltd",
+   "name": "Social Worth Technologies Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1469/social-worth-technologies-ltd",
    "src": "ipopremium"
   },
   {
@@ -693,14 +701,6 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1468/aditya-creative-ornaments-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-incred-holdings-ltd",
-   "name": "Incred Holdings Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1466/incred-holdings-ltd",
    "src": "ipopremium"
   },
   {
