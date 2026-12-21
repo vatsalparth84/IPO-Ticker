@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:57:18.510Z",
+ "updated": "2026-12-21T05:24:27.848Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -11,6 +11,22 @@
   }
  },
  "ipos": [
+  {
+   "id": "carlsberg-india",
+   "name": "Carlsberg India",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 404,
+   "hi": 425,
+   "lot": 35,
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
+   "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
+   "size": "₹3672.8 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
   {
    "id": "sillverton-industries",
    "name": "Sillverton Industries",
@@ -88,22 +104,6 @@
    "logo": "https://media.ipoji.com/ipo/images/appl-containers-logo.png",
    "url": "https://www.ipoji.com/ipo/appl-containers-ipo",
    "size": "₹306.72 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "carlsberg-india",
-   "name": "Carlsberg India",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 404,
-   "hi": 425,
-   "lot": 35,
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
-   "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
-   "size": "₹3672.8 Cr",
    "src": "ipoji",
    "det": 1
   },
