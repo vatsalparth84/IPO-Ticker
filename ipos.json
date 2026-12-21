@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21T10:40:20.590Z",
+ "updated": "2026-12-21T15:33:29.658Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 49
+   "count": 50
   },
   "ipopremium": {
    "ok": true,
-   "count": 9
+   "count": 8
   }
  },
  "ipos": [
@@ -346,6 +346,22 @@
    "det": 1
   },
   {
+   "id": "conceptia-technologies",
+   "name": "Conceptia Technologies IPO",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 77,
+   "hi": 81,
+   "lot": 1600,
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "logo": "https://media.ipoji.com/ipo/images/conceptia-ipo-logo.png",
+   "url": "https://www.ipoji.com/ipo/conceptia-technologies-ipo",
+   "size": "₹21.07 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "sk-finance",
    "name": "SK Finance",
    "type": "Mainboard",
@@ -638,14 +654,6 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
-  },
-  {
-   "id": "ip-conceptia-technologies-ltd",
-   "name": "Conceptia Technologies Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1495/conceptia-technologies-ltd",
-   "src": "ipopremium"
   },
   {
    "id": "ip-oravel-stays-ltd",
