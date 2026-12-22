@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:36:19.714Z",
+ "updated": "2026-12-22T14:20:34.817Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -186,6 +186,22 @@
    "det": 1
   },
   {
+   "id": "shriram-food-industry",
+   "name": "Shriram Food Industry IPO",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 52,
+   "hi": 57,
+   "lot": 260,
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "logo": "https://media.ipoji.com/ipo/images/shriram_food_industry_ipo_logo.jpeg",
+   "url": "https://www.ipoji.com/ipo/shriram-food-industry-ipo",
+   "size": "₹150.43 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
    "id": "transline-technologies",
    "name": "Transline Technologies",
    "type": "Mainboard",
@@ -214,22 +230,6 @@
    "logo": "https://media.ipoji.com/ipo/images/oswal-cables-logo.png",
    "url": "https://www.ipoji.com/ipo/oswal-cables-ipo",
    "size": "₹435 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "shriram-food-industry",
-   "name": "Shriram Food Industry IPO",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 52,
-   "hi": 57,
-   "lot": 260,
-   "open": "2026-12-28",
-   "close": "2026-12-30",
-   "logo": "https://media.ipoji.com/ipo/images/shriram_food_industry_ipo_logo.jpeg",
-   "url": "https://www.ipoji.com/ipo/shriram-food-industry-ipo",
-   "size": "₹150.43 Cr",
    "src": "ipoji",
    "det": 1
   },
