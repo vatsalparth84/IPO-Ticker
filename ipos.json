@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:33:44.136Z",
+ "updated": "2026-12-22T03:36:19.714Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "ipopremium": {
    "ok": true,
-   "count": 12
+   "count": 10
   }
  },
  "ipos": [
@@ -696,27 +696,11 @@
    "src": "ipopremium"
   },
   {
-   "id": "ip-veritas-finance-ltd",
-   "name": "Veritas Finance Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1471/veritas-finance-ltd",
-   "src": "ipopremium"
-  },
-  {
    "id": "ip-aditya-creative-ornaments-ltd",
    "name": "Aditya Creative Ornaments Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1468/aditya-creative-ornaments-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-incred-holdings-ltd",
-   "name": "Incred Holdings Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1466/incred-holdings-ltd",
    "src": "ipopremium"
   }
  ]
