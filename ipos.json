@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T14:20:34.817Z",
+ "updated": "2026-12-23T00:26:25.864Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 48
+   "count": 46
   },
   "ipopremium": {
    "ok": true,
-   "count": 10
+   "count": 12
   }
  },
  "ipos": [
@@ -24,38 +24,6 @@
    "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
    "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
    "size": "₹3672.8 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "sillverton-industries",
-   "name": "Sillverton Industries",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 68,
-   "hi": 72,
-   "lot": 208,
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "logo": "https://media.ipoji.com/ipo/images/silverton-industries-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/sillverton-industries-ipo",
-   "size": "₹425 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "svatantra-microfin",
-   "name": "Svatantra Microfin",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 104,
-   "hi": 110,
-   "lot": 136,
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "logo": "https://media.ipoji.com/ipo/images/svatantra-microfin-limited-logo.png",
-   "url": "https://www.ipoji.com/ipo/svatantra-microfin-ipo",
-   "size": "₹2115 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -622,6 +590,22 @@
    "size": "₹8,010 Cr Fresh + 11.34 Crore Shares OFS",
    "src": "ipoji",
    "det": 1
+  },
+  {
+   "id": "ip-svatantra-microfin-ltd",
+   "name": "Svatantra Microfin Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1476/svatantra-microfin-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-sillverton-industries-ltd",
+   "name": "Sillverton Industries Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1482/sillverton-industries-ltd",
+   "src": "ipopremium"
   },
   {
    "id": "ip-alps-digital-devices-ltd",
