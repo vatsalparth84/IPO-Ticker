@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:01:01.999Z",
+ "updated": "2026-12-23T17:45:41.294Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -282,22 +282,6 @@
    "det": 1
   },
   {
-   "id": "conceptia-technologies",
-   "name": "Conceptia Technologies IPO",
-   "type": "SME",
-   "ex": "NSE SME",
-   "lo": 77,
-   "hi": 81,
-   "lot": 1600,
-   "open": "2026-12-28",
-   "close": "2026-12-30",
-   "logo": "https://media.ipoji.com/ipo/images/conceptia-ipo-logo.png",
-   "url": "https://www.ipoji.com/ipo/conceptia-technologies-ipo",
-   "size": "₹21.07 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
    "id": "utazzo-services",
    "name": "Utazzo Services",
    "type": "SME",
@@ -310,6 +294,22 @@
    "logo": "https://media.ipoji.com/ipo/images/utazzo-logo.png",
    "url": "https://www.ipoji.com/ipo/utazzo-services-ipo",
    "size": "₹17.49 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "conceptia-technologies",
+   "name": "Conceptia Technologies IPO",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 77,
+   "hi": 81,
+   "lot": 1600,
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "logo": "https://media.ipoji.com/ipo/images/conceptia-ipo-logo.png",
+   "url": "https://www.ipoji.com/ipo/conceptia-technologies-ipo",
+   "size": "₹21.07 Cr",
    "src": "ipoji",
    "det": 1
   },
