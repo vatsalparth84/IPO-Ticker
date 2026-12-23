@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T00:26:25.864Z",
+ "updated": "2026-12-23T11:01:01.999Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 46
+   "count": 47
   },
   "ipopremium": {
    "ok": true,
-   "count": 12
+   "count": 11
   }
  },
  "ipos": [
@@ -294,6 +294,22 @@
    "logo": "https://media.ipoji.com/ipo/images/conceptia-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/conceptia-technologies-ipo",
    "size": "₹21.07 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "utazzo-services",
+   "name": "Utazzo Services",
+   "type": "SME",
+   "ex": "BSE SME",
+   "lo": 63,
+   "hi": 63,
+   "lot": 2000,
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "logo": "https://media.ipoji.com/ipo/images/utazzo-logo.png",
+   "url": "https://www.ipoji.com/ipo/utazzo-services-ipo",
+   "size": "₹17.49 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -677,14 +693,6 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1469/social-worth-technologies-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-aditya-creative-ornaments-ltd",
-   "name": "Aditya Creative Ornaments Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1468/aditya-creative-ornaments-ltd",
    "src": "ipopremium"
   }
  ]
