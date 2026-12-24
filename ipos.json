@@ -1,94 +1,16 @@
 {
- "updated": "2026-12-23T17:45:41.294Z",
+ "updated": "2026-12-24T02:50:18.012Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 47
+   "count": 42
   },
   "ipopremium": {
    "ok": true,
-   "count": 11
+   "count": 12
   }
  },
  "ipos": [
-  {
-   "id": "carlsberg-india",
-   "name": "Carlsberg India",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 404,
-   "hi": 425,
-   "lot": 35,
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "logo": "https://media.ipoji.com/ipo/images/carlsberg-india-logo.png",
-   "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
-   "size": "₹3672.8 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "ujin-pharma",
-   "name": "Ujin Pharma",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 145,
-   "hi": 153,
-   "lot": 90,
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "logo": "https://media.ipoji.com/ipo/images/ujin-pharma-ltd-logo.png",
-   "url": "https://www.ipoji.com/ipo/ujin-pharma-ipo",
-   "size": "₹293.02 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "hotel-polo-towers",
-   "name": "Hotel Polo Towers",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 235,
-   "hi": 268,
-   "lot": 55,
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "logo": "https://media.ipoji.com/ipo/images/hotel-polo-towers-logo.png",
-   "url": "https://www.ipoji.com/ipo/hotel-polo-towers-ipo",
-   "size": "₹418 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "appl-containers",
-   "name": "Appl Containers",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 774,
-   "hi": 819,
-   "lot": 18,
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "logo": "https://media.ipoji.com/ipo/images/appl-containers-logo.png",
-   "url": "https://www.ipoji.com/ipo/appl-containers-ipo",
-   "size": "₹306.72 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "ndr-invit-trust-invit-details",
-   "name": "NDR InvIT Trust  InvIT Details",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 144,
-   "hi": 145,
-   "lot": 103,
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "logo": "https://media.ipoji.com/ipo/images/ndr-invit-trust-logo.png",
-   "size": "₹750 Cr",
-   "src": "ipoji"
-  },
   {
    "id": "anjali-labtech",
    "name": "Anjali Labtech",
@@ -154,6 +76,20 @@
    "det": 1
   },
   {
+   "id": "ndr-invit-trust-invit-details",
+   "name": "NDR InvIT Trust  InvIT Details",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "lo": 144,
+   "hi": 145,
+   "lot": 103,
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "logo": "https://media.ipoji.com/ipo/images/ndr-invit-trust-logo.png",
+   "size": "₹750 Cr",
+   "src": "ipoji"
+  },
+  {
    "id": "shriram-food-industry",
    "name": "Shriram Food Industry IPO",
    "type": "Mainboard",
@@ -198,22 +134,6 @@
    "logo": "https://media.ipoji.com/ipo/images/oswal-cables-logo.png",
    "url": "https://www.ipoji.com/ipo/oswal-cables-ipo",
    "size": "₹435 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "harit-industries",
-   "name": "Harit Industries",
-   "type": "SME",
-   "ex": "NSE SME",
-   "lo": 114,
-   "hi": 120,
-   "lot": 1200,
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "logo": "https://media.ipoji.com/ipo/images/harit_industries_logo.png",
-   "url": "https://www.ipoji.com/ipo/harit-industries-ipo",
-   "size": "₹70 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -608,6 +528,46 @@
    "det": 1
   },
   {
+   "id": "ip-hotel-polo-towers-ltd",
+   "name": "Hotel Polo Towers Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-appl-containers-ltd",
+   "name": "Appl Containers Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1484/appl-containers-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-ujin-pharma-ltd",
+   "name": "Ujin Pharma Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1485/ujin-pharma-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-harit-industries-ltd",
+   "name": "Harit Industries Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1488/harit-industries-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-carlsberg-india-ltd",
+   "name": "Carlsberg India Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1475/carlsberg-india-ltd",
+   "src": "ipopremium"
+  },
+  {
    "id": "ip-svatantra-microfin-ltd",
    "name": "Svatantra Microfin Ltd",
    "type": "Mainboard",
@@ -661,38 +621,6 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-govindah-nutrition-ltd",
-   "name": "Govindah Nutrition Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1474/govindah-nutrition-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-atomberg-technologies-ltd",
-   "name": "Atomberg Technologies Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1473/atomberg-technologies-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-lalbaba-engineering-ltd",
-   "name": "Lalbaba Engineering Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1472/lalbaba-engineering-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-social-worth-technologies-ltd",
-   "name": "Social Worth Technologies Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1469/social-worth-technologies-ltd",
    "src": "ipopremium"
   }
  ]
