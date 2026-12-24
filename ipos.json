@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:34:56.986Z",
+ "updated": "2026-12-24T21:42:58.738Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -544,19 +544,19 @@
    "src": "ipopremium"
   },
   {
-   "id": "ip-ujin-pharma-ltd",
-   "name": "Ujin Pharma Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1485/ujin-pharma-ltd",
-   "src": "ipopremium"
-  },
-  {
    "id": "ip-harit-industries-ltd",
    "name": "Harit Industries Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1488/harit-industries-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-ujin-pharma-ltd",
+   "name": "Ujin Pharma Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1485/ujin-pharma-ltd",
    "src": "ipopremium"
   },
   {
