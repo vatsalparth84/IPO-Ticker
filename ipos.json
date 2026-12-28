@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:00:27.263Z",
+ "updated": "2026-12-28T10:53:57.709Z",
  "sources": {
   "ipoji": {
    "ok": true,
@@ -494,14 +494,6 @@
    "det": 1
   },
   {
-   "id": "ip-anjali-labtech-ltd",
-   "name": "Anjali Labtech Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1477/anjali-labtech-ltd",
-   "src": "ipopremium"
-  },
-  {
    "id": "ip-apar-advertisers-ltd",
    "name": "Apar Advertisers Ltd",
    "type": "Mainboard",
@@ -510,19 +502,11 @@
    "src": "ipopremium"
   },
   {
-   "id": "ip-hotel-polo-towers-ltd",
-   "name": "Hotel Polo Towers Ltd",
+   "id": "ip-anjali-labtech-ltd",
+   "name": "Anjali Labtech Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-appl-containers-ltd",
-   "name": "Appl Containers Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1484/appl-containers-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1477/anjali-labtech-ltd",
    "src": "ipopremium"
   },
   {
@@ -542,6 +526,14 @@
    "src": "ipopremium"
   },
   {
+   "id": "ip-appl-containers-ltd",
+   "name": "Appl Containers Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1484/appl-containers-ltd",
+   "src": "ipopremium"
+  },
+  {
    "id": "ip-carlsberg-india-ltd",
    "name": "Carlsberg India Ltd",
    "type": "Mainboard",
@@ -550,11 +542,11 @@
    "src": "ipopremium"
   },
   {
-   "id": "ip-svatantra-microfin-ltd",
-   "name": "Svatantra Microfin Ltd",
+   "id": "ip-hotel-polo-towers-ltd",
+   "name": "Hotel Polo Towers Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1476/svatantra-microfin-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd",
    "src": "ipopremium"
   },
   {
@@ -566,19 +558,19 @@
    "src": "ipopremium"
   },
   {
-   "id": "ip-alps-digital-devices-ltd",
-   "name": "Alps Digital Devices Ltd",
+   "id": "ip-svatantra-microfin-ltd",
+   "name": "Svatantra Microfin Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1452/alps-digital-devices-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1476/svatantra-microfin-ltd",
    "src": "ipopremium"
   },
   {
-   "id": "ip-dasra-healthcare-ltd",
-   "name": "Dasra Healthcare Ltd",
+   "id": "ip-paptech-corp-ltd",
+   "name": "Paptech Corp Ltd",
    "type": "Mainboard",
    "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1478/dasra-healthcare-ltd",
+   "url": "https://www.ipopremium.in/view/ipo/1483/paptech-corp-ltd",
    "src": "ipopremium"
   },
   {
@@ -587,6 +579,14 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1479/meta-tech-ventures-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-dasra-healthcare-ltd",
+   "name": "Dasra Healthcare Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1478/dasra-healthcare-ltd",
    "src": "ipopremium"
   }
  ]
