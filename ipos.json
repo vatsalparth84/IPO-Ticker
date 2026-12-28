@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T08:26:59.986Z",
+ "updated": "2026-12-28T03:00:27.263Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 42
+   "count": 40
   },
   "ipopremium": {
    "ok": true,
@@ -11,22 +11,6 @@
   }
  },
  "ipos": [
-  {
-   "id": "anjali-labtech",
-   "name": "Anjali Labtech",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 512,
-   "hi": 539,
-   "lot": 27,
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "logo": "https://media.ipoji.com/ipo/images/anjali-labtech-logo.png",
-   "url": "https://www.ipoji.com/ipo/anjali-labtech-ipo",
-   "size": "₹1100 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
   {
    "id": "sagar-defence-engineering",
    "name": "Sagar Defence Engineering",
@@ -134,22 +118,6 @@
    "logo": "https://media.ipoji.com/ipo/images/oswal-cables-logo.png",
    "url": "https://www.ipoji.com/ipo/oswal-cables-ipo",
    "size": "₹435 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "apar-advertisers",
-   "name": "Apar Advertisers",
-   "type": "SME",
-   "ex": "BSE SME",
-   "lo": 71,
-   "hi": 75,
-   "lot": 1600,
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "logo": "https://media.ipoji.com/ipo/images/apar_advertisers_ipo.png",
-   "url": "https://www.ipoji.com/ipo/apar-advertisers-ipo",
-   "size": "₹18.74 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -526,6 +494,22 @@
    "det": 1
   },
   {
+   "id": "ip-anjali-labtech-ltd",
+   "name": "Anjali Labtech Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1477/anjali-labtech-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-apar-advertisers-ltd",
+   "name": "Apar Advertisers Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1487/apar-advertisers-ltd",
+   "src": "ipopremium"
+  },
+  {
    "id": "ip-hotel-polo-towers-ltd",
    "name": "Hotel Polo Towers Ltd",
    "type": "Mainboard",
@@ -603,22 +587,6 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1479/meta-tech-ventures-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-paptech-corp-ltd",
-   "name": "Paptech Corp Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1483/paptech-corp-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-oravel-stays-ltd",
-   "name": "Oravel Stays Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd",
    "src": "ipopremium"
   }
  ]
