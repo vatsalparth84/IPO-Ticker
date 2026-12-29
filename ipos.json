@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T10:53:57.709Z",
+ "updated": "2026-12-29T03:48:45.075Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 40
+   "count": 38
   },
   "ipopremium": {
    "ok": true,
@@ -118,38 +118,6 @@
    "logo": "https://media.ipoji.com/ipo/images/oswal-cables-logo.png",
    "url": "https://www.ipoji.com/ipo/oswal-cables-ipo",
    "size": "₹435 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "neptune-holidays",
-   "name": "Neptune Holidays IPO",
-   "type": "SME",
-   "ex": "BSE SME",
-   "lo": 68,
-   "hi": 72,
-   "lot": 1600,
-   "open": "2026-12-21",
-   "close": "2026-12-23",
-   "logo": "https://media.ipoji.com/ipo/images/neptune-holidays-logo.png",
-   "url": "https://www.ipoji.com/ipo/neptune-holidays-ipo",
-   "size": "₹33.18 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "ecofuel-systems-india",
-   "name": "Ecofuel Systems India IPO",
-   "type": "SME",
-   "ex": "NSE SME",
-   "lo": 102,
-   "hi": 108,
-   "lot": 1200,
-   "open": "2026-12-21",
-   "close": "2026-12-23",
-   "logo": "https://media.ipoji.com/ipo/images/ecofuel-logo.png",
-   "url": "https://www.ipoji.com/ipo/ecofuel-systems-india-ipo",
-   "size": "₹64.83 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -494,6 +462,22 @@
    "det": 1
   },
   {
+   "id": "ip-neptune-holidays-ltd",
+   "name": "Neptune Holidays Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1491/neptune-holidays-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-ecofuel-systems-ltd",
+   "name": "Ecofuel Systems Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1490/ecofuel-systems-ltd",
+   "src": "ipopremium"
+  },
+  {
    "id": "ip-apar-advertisers-ltd",
    "name": "Apar Advertisers Ltd",
    "type": "Mainboard",
@@ -571,22 +555,6 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1483/paptech-corp-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-meta-tech-ventures-ltd",
-   "name": "Meta Tech Ventures Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1479/meta-tech-ventures-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-dasra-healthcare-ltd",
-   "name": "Dasra Healthcare Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1478/dasra-healthcare-ltd",
    "src": "ipopremium"
   }
  ]
