@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T03:48:45.075Z",
+ "updated": "2026-12-30T00:52:47.163Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 38
+   "count": 34
   },
   "ipopremium": {
    "ok": true,
@@ -11,54 +11,6 @@
   }
  },
  "ipos": [
-  {
-   "id": "sagar-defence-engineering",
-   "name": "Sagar Defence Engineering",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 93,
-   "hi": 98,
-   "lot": 153,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "logo": "https://media.ipoji.com/ipo/images/sagar-defence-engineering-limited-logo.png",
-   "url": "https://www.ipoji.com/ipo/sagar-defence-engineering-ipo",
-   "size": "₹3409.5 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "supreet-chemicals",
-   "name": "Supreet Chemicals IPO",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 134,
-   "hi": 142,
-   "lot": 105,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "logo": "https://media.ipoji.com/ipo/images/supreet-chemicals-logo.png",
-   "url": "https://www.ipoji.com/ipo/supreet-chemicals-ipo",
-   "size": "₹400 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "krishna-buildspace",
-   "name": "Krishna Buildspace IPO",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 129,
-   "hi": 136,
-   "lot": 110,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "logo": "https://media.ipoji.com/ipo/images/krishna-buildspace-logo.png",
-   "url": "https://www.ipoji.com/ipo/krishna-buildspace-ipo",
-   "size": "₹134.64 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
   {
    "id": "ndr-invit-trust-invit-details",
    "name": "NDR InvIT Trust  InvIT Details",
@@ -118,22 +70,6 @@
    "logo": "https://media.ipoji.com/ipo/images/oswal-cables-logo.png",
    "url": "https://www.ipoji.com/ipo/oswal-cables-ipo",
    "size": "₹435 Cr",
-   "src": "ipoji",
-   "det": 1
-  },
-  {
-   "id": "maharaja-polyfab",
-   "name": "Maharaja Polyfab IPO",
-   "type": "SME",
-   "ex": "BSE SME",
-   "lo": 84,
-   "hi": 84,
-   "lot": 1600,
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "logo": "https://media.ipoji.com/ipo/images/maharaja-polyfab-logo.png",
-   "url": "https://www.ipoji.com/ipo/maharaja-polyfab-ipo",
-   "size": "₹47.47 Cr",
    "src": "ipoji",
    "det": 1
   },
@@ -462,6 +398,38 @@
    "det": 1
   },
   {
+   "id": "ip-maharaja-polyfab-ltd",
+   "name": "Maharaja Polyfab Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1494/maharaja-polyfab-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-sagar-defence-engineering-ltd",
+   "name": "Sagar Defence Engineering Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1493/sagar-defence-engineering-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-krishna-buildspace-ltd",
+   "name": "Krishna Buildspace Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1492/krishna-buildspace-ltd",
+   "src": "ipopremium"
+  },
+  {
+   "id": "ip-supreet-chemicals-ltd",
+   "name": "Supreet Chemicals Ltd",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1362/supreet-chemicals-ltd",
+   "src": "ipopremium"
+  },
+  {
    "id": "ip-neptune-holidays-ltd",
    "name": "Neptune Holidays Ltd",
    "type": "Mainboard",
@@ -523,38 +491,6 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1475/carlsberg-india-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-hotel-polo-towers-ltd",
-   "name": "Hotel Polo Towers Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-sillverton-industries-ltd",
-   "name": "Sillverton Industries Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1482/sillverton-industries-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-svatantra-microfin-ltd",
-   "name": "Svatantra Microfin Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1476/svatantra-microfin-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-paptech-corp-ltd",
-   "name": "Paptech Corp Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1483/paptech-corp-ltd",
    "src": "ipopremium"
   }
  ]
