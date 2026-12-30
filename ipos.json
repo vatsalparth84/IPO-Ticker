@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T00:52:47.163Z",
+ "updated": "2026-12-30T15:23:48.277Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 34
+   "count": 33
   },
   "ipopremium": {
    "ok": true,
@@ -11,20 +11,6 @@
   }
  },
  "ipos": [
-  {
-   "id": "ndr-invit-trust-invit-details",
-   "name": "NDR InvIT Trust  InvIT Details",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "lo": 144,
-   "hi": 145,
-   "lot": 103,
-   "open": "2026-12-18",
-   "close": "2026-12-22",
-   "logo": "https://media.ipoji.com/ipo/images/ndr-invit-trust-logo.png",
-   "size": "₹750 Cr",
-   "src": "ipoji"
-  },
   {
    "id": "shriram-food-industry",
    "name": "Shriram Food Industry IPO",
@@ -454,6 +440,14 @@
    "src": "ipopremium"
   },
   {
+   "id": "ip-ndr-invit-trust",
+   "name": "Ndr Invit Trust",
+   "type": "Mainboard",
+   "ex": "NSE · BSE",
+   "url": "https://www.ipopremium.in/view/ipo/1486/ndr-invit-trust",
+   "src": "ipopremium"
+  },
+  {
    "id": "ip-anjali-labtech-ltd",
    "name": "Anjali Labtech Ltd",
    "type": "Mainboard",
@@ -483,14 +477,6 @@
    "type": "Mainboard",
    "ex": "NSE · BSE",
    "url": "https://www.ipopremium.in/view/ipo/1484/appl-containers-ltd",
-   "src": "ipopremium"
-  },
-  {
-   "id": "ip-carlsberg-india-ltd",
-   "name": "Carlsberg India Ltd",
-   "type": "Mainboard",
-   "ex": "NSE · BSE",
-   "url": "https://www.ipopremium.in/view/ipo/1475/carlsberg-india-ltd",
    "src": "ipopremium"
   }
  ]
