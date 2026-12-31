@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T15:23:48.277Z",
+ "updated": "2026-12-31T08:42:29.729Z",
  "sources": {
   "ipoji": {
    "ok": true,
-   "count": 33
+   "count": 34
   },
   "ipopremium": {
    "ok": true,
@@ -72,6 +72,22 @@
    "logo": "https://media.ipoji.com/ipo/images/conceptia-ipo-logo.png",
    "url": "https://www.ipoji.com/ipo/conceptia-technologies-ipo",
    "size": "₹21.07 Cr",
+   "src": "ipoji",
+   "det": 1
+  },
+  {
+   "id": "nexa-defence",
+   "name": "Nexa Defence (I)",
+   "type": "SME",
+   "ex": "NSE SME",
+   "lo": 119,
+   "hi": 125,
+   "lot": 1000,
+   "open": "2027-01-07",
+   "close": "2027-01-11",
+   "logo": "https://media.ipoji.com/ipo/images/nexa-defence-logo.png",
+   "url": "https://www.ipoji.com/ipo/nexa-defence-ipo",
+   "size": "₹42.05 Cr",
    "src": "ipoji",
    "det": 1
   },
